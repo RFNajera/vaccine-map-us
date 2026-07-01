@@ -1,0 +1,1703 @@
+{
+  "ME": {
+    "code": "ME",
+    "name": "Maine",
+    "healthDeptName": "Maine Center for Disease Control and Prevention (Maine CDC), Department of Health and Human Services",
+    "healthDeptUrl": "https://www.maine.gov/dhhs/mecdc/diseases-conditions/immunization/immunization-requirements-for-schools-child-care-camp",
+    "requiredVaccines": [
+      "DTaP (5 doses for K; 4 if 4th dose on/after 4th birthday)",
+      "Polio (4 doses for K; 3 if 3rd dose on/after 4th birthday)",
+      "MMR – 2 doses",
+      "Varicella – 2 doses",
+      "Tdap – 1 dose (Grade 7 entry)",
+      "Meningococcal Conjugate (MenACWY) – 1 dose (Grade 7); 2 doses by Grade 12 (unless 1st given on/after age 16)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": false,
+      "philosophical": false,
+      "notes": "Maine repealed its religious and philosophical exemptions effective September 1, 2021 (LD 798, enacted 2019). The only remaining non-medical exception is for students who had a valid philosophical or religious exemption on file prior to September 1, 2021 AND have an Individualized Education Program (IEP) — those students may maintain the exemption. All new requests for religious or philosophical exemptions are denied. Only medical exemptions (documented by a licensed health care provider) are accepted."
+    },
+    "exemptionCategory": "medical_only",
+    "summary": "Maine requires DTaP/Tdap, Polio, MMR, and Varicella for all K–12 students, with Tdap and MenACWY added at Grade 7 entry and a MenACWY booster by Grade 12. COVID-19 is not required. Maine is one of only a few states that prohibits all non-medical exemptions; the religious and philosophical exemptions were eliminated in 2021, making medical exemption the only permissible opt-out.",
+    "sources": [
+      "https://www.maine.gov/dhhs/mecdc/diseases-conditions/immunization/immunization-requirements-for-schools-child-care-camp",
+      "https://www.maine.gov/dhhs/about/rulemaking/immunization-requirements-school-children-10-144-cmr-ch-261-2026-05-27",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "NH": {
+    "code": "NH",
+    "name": "New Hampshire",
+    "healthDeptName": "New Hampshire Department of Health and Human Services, Division of Public Health Services, Immunization Program",
+    "healthDeptUrl": "https://www.dhhs.nh.gov/programs-services/child-protection-juvenile-justice/childcare/school-immunization-requirements",
+    "requiredVaccines": [
+      "DTaP/Tdap (4–5 doses K–6; Tdap 1 dose for Grade 7 entry)",
+      "Polio – 3 or 4 doses (last dose on/after 4th birthday)",
+      "MMR – 2 doses",
+      "Varicella – 2 doses",
+      "Hepatitis B – 3 doses",
+      "Haemophilus influenzae type b (Hib) – required for child care / pre-K",
+      "Hepatitis A – 2 doses (pre-K through Grade 6)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "New Hampshire allows medical and religious exemptions (RSA 200:38). A religious exemption requires a written statement from a parent or guardian. In 2025, the Legislature transferred authority over the required vaccine schedule from the Health Commissioner to the Legislature (passed with the state budget), though all previously approved vaccines were grandfathered, so the required list is unchanged for 2025–2026. No philosophical exemption is permitted."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "New Hampshire requires DTaP/Tdap, Polio, MMR, Varicella, and Hepatitis B for all K–12 students, with Hib and Hepatitis A required for younger children in child care and early grades. Tdap is required at Grade 7 entry. COVID-19 is not required. Religious exemptions are permitted; philosophical exemptions are not.",
+    "sources": [
+      "https://mason.sau89.org/wp-content/uploads/2025-2026-State-of-NH-School-Immunization-Requirements.pdf",
+      "https://www.nhpr.org/nh-news/2026-02-12/vaccine-legislation-new-hampshire-2026",
+      "https://www.citizenscount.org/issues/vaccinations",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "VT": {
+    "code": "VT",
+    "name": "Vermont",
+    "healthDeptName": "Vermont Department of Health, Immunization Program",
+    "healthDeptUrl": "https://www.healthvermont.gov/disease-control/immunizations/immunization-information-child-care-and-school-providers",
+    "requiredVaccines": [
+      "DTaP/Tdap",
+      "Polio",
+      "MMR – 2 doses",
+      "Varicella",
+      "Hepatitis B",
+      "Hepatitis A",
+      "Hib (child care / pre-K)",
+      "Pneumococcal (child care / pre-K)",
+      "Meningococcal – required at certain grade levels"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Vermont allows medical and religious exemptions (18 V.S.A. § 1121). A religious exemption is claimed through a written statement by the parent or guardian; Vermont previously allowed a broader philosophical exemption but removed it in 2015, retaining only the religious exemption. Medical exemptions require documentation from a licensed health care practitioner."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Vermont requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis B, Hepatitis A, and Hib/PCV for younger children, with Meningococcal at designated grade levels, for enrollment in public or independent K–12 schools. COVID-19 is not required. Vermont eliminated its philosophical/personal-belief exemption in 2015; only medical and religious exemptions are currently available.",
+    "sources": [
+      "https://www.healthvermont.gov/disease-control/immunizations/immunization-information-child-care-and-school-providers",
+      "https://www.healthvermont.gov/sites/default/files/documents/pdf/ID_IZ_K12_schoolentry_iz_requirements.pdf",
+      "https://legislature.vermont.gov/statutes/section/18/021/01121",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "MA": {
+    "code": "MA",
+    "name": "Massachusetts",
+    "healthDeptName": "Massachusetts Department of Public Health, Immunization Division",
+    "healthDeptUrl": "https://www.mass.gov/info-details/school-immunizations",
+    "requiredVaccines": [
+      "DTaP/Tdap (DTaP for K–6; Tdap required for Grades 7–12)",
+      "Polio – 4 doses",
+      "MMR – 2 doses",
+      "Varicella – 2 doses",
+      "Hepatitis B – 3 doses",
+      "Meningococcal Conjugate (MenACWY) – 1 dose (Grades 7–10 phase-in ongoing; 2nd dose for Grade 12)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Massachusetts permits medical and religious exemptions (105 CMR 220.000). Medical exemptions must be documented by a physician stating a contraindication. Religious exemptions are submitted in writing by the parent or guardian stating the vaccine conflicts with a sincerely held religious belief; no specific religious affiliation is required. No philosophical exemption is allowed."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Massachusetts requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis B, and (for Grades 7–12) Tdap and MenACWY for all K–12 students under 105 CMR 220.000. COVID-19 is not required (the vaccine was recommended but a proposed school requirement was withdrawn). The MenACWY phased requirement for middle/high school grades is still being implemented.",
+    "sources": [
+      "https://www.mass.gov/info-details/school-immunizations",
+      "https://www.mass.gov/doc/immunization-requirements-for-school-entry-updated-21226/download",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "RI": {
+    "code": "RI",
+    "name": "Rhode Island",
+    "healthDeptName": "Rhode Island Department of Health (RIDOH), Immunization Program",
+    "healthDeptUrl": "https://health.ri.gov/immunization/information/schools-and-child-care-facilities-and-workers",
+    "requiredVaccines": [
+      "DTaP – 5 doses (K); Tdap – 1 dose (Grade 7)",
+      "Polio – 4 doses",
+      "MMR – 2 doses",
+      "Varicella – 2 doses",
+      "Hepatitis B – 3 doses",
+      "Hepatitis A – 2 doses",
+      "Hib – 3 doses (child care / pre-K)",
+      "Pneumococcal Conjugate – 4 doses (child care / pre-K)",
+      "Influenza – 1 dose annually (child care / pre-K through K)",
+      "Meningococcal Conjugate (MCV4) – 1 dose (Grade 7); booster dose (Grade 12)",
+      "HPV – 3-dose series (Grades 7–9, phased; no exclusion from school for non-compliance)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Rhode Island permits medical and religious exemptions for students in public and private child care, preschool, and K–12 schools. A medical exemption must be signed by a healthcare professional; a religious exemption is granted via an official RIDOH Religious Immunization Exemption Certificate. No philosophical exemption is available. Rhode Island is notable for including HPV as a required vaccine (Grades 7–9), though no student may be excluded solely for non-compliance with HPV requirements."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Rhode Island has one of the most comprehensive school immunization schedules in the Northeast, requiring DTaP/Tdap, Polio, MMR, Varicella, Hepatitis A and B, MenACWY (Grades 7 and 12), and HPV (Grades 7–9, with no exclusion penalty). Influenza is required for child care and pre-K children. COVID-19 is not required. Medical and religious exemptions are available; philosophical exemptions are not.",
+    "sources": [
+      "https://health.ri.gov/immunization/information/schools-and-child-care-facilities-and-workers",
+      "https://rikidscount.org/wp-content/uploads/2026/04/2026_rhode-island-kids-count-factbook_childhood-immunizations.pdf",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "CT": {
+    "code": "CT",
+    "name": "Connecticut",
+    "healthDeptName": "Connecticut Department of Public Health, Immunization Program",
+    "healthDeptUrl": "https://portal.ct.gov/dph/infectious-diseases/immunization/immunization-requirements",
+    "requiredVaccines": [
+      "DTaP/Tdap (4 doses pre-K/K; Tdap for Grades 7–12)",
+      "Polio – 3 or 4 doses",
+      "MMR – 2 doses",
+      "Varicella – 2 doses (or documented disease)",
+      "Hepatitis B – 3 doses",
+      "Hepatitis A – 2 doses (all grades K–12, for students born 1/1/2007 or later)",
+      "Hib – 1 dose (pre-K; not required after age 5)",
+      "Pneumococcal – 1 dose (pre-K/K; not required after age 5)",
+      "Influenza – 1 annual dose (pre-K children ages 24–59 months)",
+      "Meningococcal Conjugate – 1 dose (Grades 7–12)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": false,
+      "philosophical": false,
+      "notes": "Connecticut repealed its religious exemption effective April 28, 2021 (Public Act 21-6). No new religious or philosophical exemptions are accepted. Students who had a valid religious exemption on file with their school as of April 27, 2021, and were enrolled in Grades K–12 at that time, may maintain that exemption through Grade 12. Students transferring from out of state after that date are not eligible for grandfathered religious exemptions. Only medical exemptions (signed by an MD, PA, or APRN) are permitted for new requests."
+    },
+    "exemptionCategory": "medical_only",
+    "summary": "Connecticut requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis A and B, Meningococcal (Grades 7–12), Hib and Pneumococcal (pre-K/K), and annual flu (pre-K) under CGS § 10-204a. COVID-19 is not required. Connecticut eliminated religious exemptions in 2021; only medical exemptions are now accepted for new applicants, with a narrow grandfathered exception for students who had valid exemptions already on file.",
+    "sources": [
+      "https://portal.ct.gov/-/media/sde/school-nursing/publications/immunization_requirements.pdf",
+      "https://portal.ct.gov/dph/-/media/dph/dph-2025/immunization/provider-page/pdfs/provider-communications/2026/important-update-ct-guidance-regarding-federal-childhood-immunization-schedule-changes-1-15-26.pdf",
+      "https://resources.finalsite.net/images/v1751991462/darienpsorg/logiqlhmowsqhoqsphrr/_ImmunizationFAQs2025-2026.pdf",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "NY": {
+    "code": "NY",
+    "name": "New York",
+    "healthDeptName": "New York State Department of Health, Bureau of Immunization",
+    "healthDeptUrl": "https://www.health.ny.gov/prevention/immunization/schools/",
+    "requiredVaccines": [
+      "DTaP/Tdap",
+      "Polio",
+      "MMR – 2 doses",
+      "Varicella – 2 doses",
+      "Hepatitis B – 3 doses",
+      "Hib (child care / pre-K)",
+      "Pneumococcal Conjugate (child care / pre-K)",
+      "Influenza – annual (child care and pre-K only)",
+      "Meningococcal Conjugate (MenACWY) – for applicable grades per NYS Public Health Law"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": false,
+      "philosophical": false,
+      "notes": "New York eliminated its religious exemption in June 2019 (Chapter 35 of the Laws of 2019, amending Public Health Law § 2164). No religious or philosophical exemptions are permitted. Only medical exemptions, certified by a licensed physician, are allowed. New York's elimination of the religious exemption was upheld by federal courts. The NYSDOH confirmed in January 2026 that childhood vaccination policies remain unchanged following federal schedule changes."
+    },
+    "exemptionCategory": "medical_only",
+    "summary": "New York requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis B, and Meningococcal for K–12 students, with Hib, PCV, and annual flu required for child care and pre-K children under Public Health Law § 2164. COVID-19 is not required. New York is one of only a few states with no non-medical exemptions; the religious exemption was repealed in 2019 and only medical exemptions are accepted.",
+    "sources": [
+      "https://www.health.ny.gov/prevention/immunization/schools/",
+      "https://www.schools.nyc.gov/docs/default-source/default-document-library/health-and-wellness/sh65-medical-immunization-requirements-sy-25-26-8-2025.pdf",
+      "https://www.schoolhealthny.com/a-z-resources/i-resources/immunizations",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "NJ": {
+    "code": "NJ",
+    "name": "New Jersey",
+    "healthDeptName": "New Jersey Department of Health, Vaccine Preventable Disease Program",
+    "healthDeptUrl": "https://www.nj.gov/health/vaccines/nj-immunization-requirements/",
+    "requiredVaccines": [
+      "DTaP/Tdap (4–5 doses K–6; Tdap for Grades 7–12)",
+      "Polio (IPV) – 3 or 4 doses",
+      "MMR – 2 doses",
+      "Varicella – 1 dose (2 recommended but only 1 required for school)",
+      "Hepatitis B – 3 doses",
+      "Meningococcal Conjugate (MenACWY) – 1 dose for students age 10+ in Grades 7–12",
+      "Hib – child care / pre-K",
+      "Pneumococcal Conjugate (PCV) – child care / pre-K",
+      "Influenza – annual, child care / pre-K"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "New Jersey permits medical and religious exemptions. Medical exemptions require written documentation from a licensed physician; religious exemptions require a written statement from the parent or guardian that a vaccine conflicts with their religious beliefs. No philosophical exemption is available. There were no new vaccination requirements for the 2025–2026 academic year."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "New Jersey requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis B, and MenACWY (Grades 7–12) for K–12 students, with additional vaccines (Hib, PCV, flu) for child care and preschool. COVID-19 is not required (recommended, not mandated). Medical and religious exemptions are available; philosophical exemptions are not.",
+    "sources": [
+      "https://www.nj.gov/health/vaccines/nj-immunization-requirements/",
+      "https://nj.gov/health/cd/documents/imm_requirements/2025_2026_ASR_special_notice.pdf",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "PA": {
+    "code": "PA",
+    "name": "Pennsylvania",
+    "healthDeptName": "Pennsylvania Department of Health, Division of Immunizations",
+    "healthDeptUrl": "https://www.pa.gov/agencies/health/programs/immunizations/school-faq",
+    "requiredVaccines": [
+      "DTaP/Tdap (4 doses; Tdap required on first day of Grade 7)",
+      "Polio – 4 doses (last dose on/after 4th birthday)",
+      "MMR – 2 doses",
+      "Varicella – 2 doses (or documented immunity/disease history)",
+      "Hepatitis B – 3 doses",
+      "Meningococcal Conjugate (MCV) – 1 dose (Grade 7 entry); booster (Grade 12 entry)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Pennsylvania allows medical, religious, and philosophical (moral/ethical conviction) exemptions under 28 Pa. Code § 23.84. A philosophical exemption requires a written, signed statement from the parent, guardian, or emancipated student objecting on religious or strong moral or ethical conviction grounds; it does not need to be renewed annually (a one-time statement is accepted). Medical exemptions require a physician's certificate. Pennsylvania is one of the few Northeast states still permitting a philosophical/ethical exemption."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Pennsylvania requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis B, and Meningococcal (Grades 7 and 12) for K–12 attendance under 28 Pa. Code Chapter 23. COVID-19 is not required. Pennsylvania uniquely allows philosophical (moral/ethical conviction) exemptions in addition to medical and religious ones, and philosophical exemptions do not require annual renewal.",
+    "sources": [
+      "https://www.pa.gov/agencies/health/programs/immunizations/school-faq",
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/immunizations/PA%20School%20Immunization%20and%20Reporting%20Requirements%20Manual.pdf",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "DE": {
+    "code": "DE",
+    "name": "Delaware",
+    "healthDeptName": "Delaware Division of Public Health, Immunization Program",
+    "healthDeptUrl": "https://www.dhss.delaware.gov/dph/php/immunizationschoolreqs.html",
+    "requiredVaccines": [
+      "DTaP (4–5 doses); Tdap booster (Grades 9–12)",
+      "Polio (IPV/OPV) – 4 doses",
+      "MMR – 2 doses",
+      "Varicella – 2 doses (or written disease history from provider)",
+      "Hepatitis B – 3 doses",
+      "Hepatitis A – 2 doses (child care / early childhood programs)",
+      "Hib (child care / early childhood)",
+      "Pneumococcal (child care / early childhood)",
+      "Meningococcal – 1 dose (Grades 9–12, phased in from 2016–2019)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Delaware permits medical and religious exemptions under Regulation 4202. Medical exemptions must be requested in writing from a healthcare provider for documented medical contraindications. Religious exemptions are available via a written statement. No philosophical exemption is available. Delaware is notable for its strong Hepatitis A requirement in early childhood settings."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Delaware requires DTaP/Tdap, Polio, MMR, Varicella, and Hepatitis B for all K–12 students, with Meningococcal added for Grades 9–12, and Hepatitis A, Hib, and PCV for early childhood programs. COVID-19 is not required. Medical and religious exemptions are available; philosophical exemptions are not.",
+    "sources": [
+      "https://education.delaware.gov/educators/whole-child-support/school-health-services/families/immunizations/",
+      "https://regulations.delaware.gov/AdminCode/title14/800/804.shtml",
+      "https://immunizedelaware.org/for-professionals/cdc-vaccine-schedule/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "MD": {
+    "code": "MD",
+    "name": "Maryland",
+    "healthDeptName": "Maryland Department of Health, Center for Immunization",
+    "healthDeptUrl": "https://health.maryland.gov/phpa/OIDEOR/IMMUN/pages/back-to-school-immunization-requirements.aspx",
+    "requiredVaccines": [
+      "DTaP/Tdap (per COMAR 10.06.04.03; Tdap required for K–Grade 2 and again for older grades)",
+      "Polio",
+      "MMR (Measles, Mumps, Rubella)",
+      "Varicella (Chickenpox)",
+      "Hepatitis B",
+      "Meningococcal (Meningitis) – required K–12",
+      "Hib (Haemophilus influenzae type b) – preschool",
+      "Pneumococcal Conjugate (PCV) – preschool"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Maryland permits medical and religious exemptions under COMAR 10.06.04.04–05. Religious exemptions are granted using the official MDH Form 896 when a parent or guardian certifies that immunization conflicts with their bona fide religious beliefs and practices; no specific religious affiliation is required (consistent with a court holding that membership in a recognized religious group cannot be required). Medical exemptions must be documented by a physician. No philosophical exemption is permitted. Neither exemption applies during a declared emergency or epidemic."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Maryland requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis B, and Meningococcal for K–12 students under COMAR 10.06.04.03, with Hib and PCV for preschool-age children. COVID-19 is not required. Medical and religious exemptions are available on the official MDH Form 896; philosophical exemptions are not permitted.",
+    "sources": [
+      "https://health.maryland.gov/phpa/OIDEOR/IMMUN/pages/back-to-school-immunization-requirements.aspx",
+      "https://health.maryland.gov/phpa/OIDEOR/IMMUN/Shared%20Documents/2025-2026_Preschools_and_Schools_Vax_Requirements_Final.pdf",
+      "https://health.maryland.gov/phpa/oideor/immun/shared%20documents/mdh_896_form.pdf",
+      "https://www.law.cornell.edu/regulations/maryland/COMAR-10-06-04-03",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "DC": {
+    "code": "DC",
+    "name": "District of Columbia",
+    "healthDeptName": "DC Health (District of Columbia Department of Health), Immunization Program",
+    "healthDeptUrl": "https://dchealth.dc.gov/page/school-immunization-requirements",
+    "requiredVaccines": [
+      "DTaP/Tdap",
+      "Polio",
+      "MMR (Measles, Mumps, Rubella)",
+      "Varicella (Chickenpox)",
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hib (Haemophilus influenzae type b)",
+      "Pneumococcal Conjugate",
+      "Meningococcal Conjugate (MenACWY)",
+      "Human Papillomavirus (HPV) – Grades 6–12 (with opt-out available)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "DC permits medical and religious exemptions under DC Official Code §§ 38-502 and 38-506. Religious exemptions require a parent or guardian to submit DC Health's Religious Immunization Exemption Certificate along with a government-issued ID; exemptions expire July 1 each year and must be renewed annually. A separate HPV Vaccination Opt-Out Certificate (also annual) is available for parents who object to the HPV vaccine specifically; this constitutes a personal-belief opt-out for HPV only. Medical exemptions do not expire unless they are temporary. No general philosophical exemption is available. Personal-belief exemption is allowed for the HPV vaccine only."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "DC requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis A and B, Hib, Pneumococcal, MenACWY, and HPV (Grades 6–12) for school attendance under the Immunization of School Students Act of 1979. COVID-19 is recommended but not required (DC repealed a COVID-19 school vaccine requirement that had been briefly enacted). HPV is a notable requirement unique among Northeast jurisdictions, though parents may opt out via an annual certificate. Religious exemptions are available (renewed annually); philosophical exemptions are not, except for the narrow HPV opt-out.",
+    "sources": [
+      "https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/School_Immunization_Policy_SY2025-26.pdf",
+      "https://vaccines.dc.gov/page/forms",
+      "https://osse.dc.gov/sites/default/files/dc/sites/osse/documents/Sept%2016%202025%20SIP%20TA%20Call%20Final%20DE.pdf",
+      "https://publichealth.jhu.edu/sites/default/files/2025-09/district_of_columbia.pdf",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "WV": {
+    "code": "WV",
+    "name": "West Virginia",
+    "healthDeptName": "West Virginia Department of Health (WVDOH), Office of Epidemiology and Prevention Services, Immunization Program",
+    "healthDeptUrl": "https://oeps.wv.gov/immunizations-religious-and-philosophical-exemptions",
+    "requiredVaccines": [
+      "DTaP/Tdap (Whooping cough / pertussis, tetanus, diphtheria)",
+      "Polio",
+      "MMR (Measles, Mumps, Rubella)",
+      "Varicella (Chickenpox)",
+      "Hepatitis B",
+      "Meningococcal (Meningitis)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "West Virginia's statutory law (W. Va. Code § 16-3-4, as reflected in the official code as of July 2026) still formally authorizes only medical exemptions; however, the practical and legal picture is more complex. Governor Morrisey signed Executive Order 7-25 on January 14, 2025, directing the Bureau for Public Health to process religious exemptions. Senate Bill 460, which would have codified religious and philosophical exemptions into statute, passed the Senate (20–12) in February 2025 but failed to advance in the House of Delegates. A November 2025 state circuit court ruling held that the state's religious-freedom law (EPRA of 2023) requires the vaccine mandate to accommodate religious objections. For the 2025–2026 school year, religious exemptions are being accepted by the Bureau for Public Health via a written letter to VaccineExemption@wv.gov and must be renewed annually. The immunize.org exemption table (May 2025) classifies WV as allowing both religious and philosophical exemptions. The situation remains legally contested, with the WV Supreme Court of Appeals reviewing a separate challenge. Philosophical exemptions were referenced in the governor's executive order but are not clearly codified. This record reflects the de facto situation for the 2025–2026 school year."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "West Virginia requires DTaP/Tdap, Polio, MMR, Varicella, Hepatitis B, and Meningococcal for K–12 school attendance under W. Va. Code § 16-3-4. COVID-19 is not required. WV had been one of the strictest states — allowing only medical exemptions — but Governor Morrisey's January 2025 executive order and a November 2025 court ruling have resulted in religious (and arguably philosophical) exemptions being granted for the 2025–2026 school year pending final legislative or judicial resolution.",
+    "sources": [
+      "https://oeps.wv.gov/immunizations-religious-and-philosophical-exemptions",
+      "https://code.wvlegislature.gov/16-3-4/",
+      "https://governor.wv.gov/article/governor-patrick-morrisey-provides-guidance-religious-exemptions-school-vaccine-mandates",
+      "https://blog.wvlegislature.gov/senate-floor-session/2025/02/21/senate-passes-vaccine-exemptions/",
+      "https://wvpublic.org/story/health-science/suit-to-block-vaccine-exemption-executive-order-filed-in-kanawha-court/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "VA": {
+    "code": "VA",
+    "name": "Virginia",
+    "healthDeptName": "Virginia Department of Health — Office of Immunization",
+    "healthDeptUrl": "https://www.vdh.virginia.gov/immunization/requirements/",
+    "requiredVaccines": [
+      "DTaP/DTP/DT (4 doses min; Tdap booster required for 7th grade entry)",
+      "Polio/IPV (4 doses min)",
+      "MMR (2 measles, 2 mumps, 1 rubella)",
+      "Hepatitis B (3-dose series)",
+      "Varicella (2 doses)",
+      "Hepatitis A (2 doses; effective July 1, 2021)",
+      "MenACWY (2 doses: first before 7th grade, second before 12th grade; effective July 1, 2021)",
+      "HPV (2-dose series; first before 7th grade; effective July 1, 2021)",
+      "Hib (children under 60 months only)",
+      "PCV (children under 60 months only)",
+      "Rotavirus (children under 8 months only)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Virginia allows a philosophical/personal belief exemption only for the HPV vaccine — a parent or guardian may opt out of HPV on the child's behalf after reviewing Board of Health-approved educational materials. All other required vaccines permit only medical or religious exemptions. Religious exemptions require a written statement that vaccination conflicts with religious beliefs. Personal-belief exemption is allowed for the HPV vaccine only."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Virginia requires an extensive list of vaccines for K–12 attendance, including DTaP, Polio, MMR, Hepatitis B, Varicella, Hepatitis A, MenACWY, and HPV (the last three effective July 1, 2021). Tdap is required for 7th grade entry and MenACWY doses are required before 7th and 12th grade. The HPV vaccine is required but parents may opt their child out by exercising the personal belief exemption unique to that vaccine. Medical and religious exemptions are available for all required vaccines.",
+    "sources": [
+      "https://www.vdh.virginia.gov/immunization/requirements/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/hepb-child-school-2025/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/hepa-child-school-2025/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/menacwy-school-2025/"
+    ]
+  },
+  "NC": {
+    "code": "NC",
+    "name": "North Carolina",
+    "healthDeptName": "North Carolina Department of Health and Human Services — Division of Public Health, Immunization Branch",
+    "healthDeptUrl": "https://www.dph.ncdhhs.gov/programs/epidemiology/immunization/schools",
+    "requiredVaccines": [
+      "DTaP (5 doses for kindergarten entry; Tdap booster for 7th grade and 12th grade)",
+      "Polio/IPV (4 doses)",
+      "MMR (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (2 doses for kindergarten; 1 dose for 12th grade entry)",
+      "MenACWY (1 dose for 7th grade; 2nd dose for 12th grade)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "North Carolina allows medical and religious exemptions. Religious exemptions are available; parents must provide a written statement that immunization conflicts with their genuine religious beliefs. Philosophical or personal belief exemptions are not permitted."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "North Carolina requires DTaP, Polio, MMR, Hepatitis B, Varicella, and Meningococcal vaccines for school attendance. Tdap boosters are required for 7th and 12th grade entry, and MenACWY is required at 7th and 12th grade. No Hepatitis A requirement exists for K–12 school entry (only childcare). Medical and religious exemptions are available; no philosophical exemption is permitted.",
+    "sources": [
+      "https://www.dph.ncdhhs.gov/programs/epidemiology/immunization/schools",
+      "https://www.dph.ncdhhs.gov/schoolvaccinefactsheet/open",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/menacwy-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "SC": {
+    "code": "SC",
+    "name": "South Carolina",
+    "healthDeptName": "South Carolina Department of Public Health — Immunization Division",
+    "healthDeptUrl": "https://dph.sc.gov/health-wellness/child-teen-health/vaccine-requirements-info",
+    "requiredVaccines": [
+      "DTaP/DTP/DT/Td (4 doses; at least one on or after 4th birthday; catch-up 3 doses acceptable for age 7+)",
+      "Tdap booster (1 dose on or after 10th birthday; required grades 7–12)",
+      "Polio/IPV (3 doses; at least one on or after 4th birthday)",
+      "MMR (2 doses; both on or after 1st birthday, ≥4 weeks apart)",
+      "Hepatitis B (3 doses; 5K–12)",
+      "Hepatitis A (2 doses; 5K–5th grade for 2025–26; 5K–6th grade beginning 2026–27)",
+      "Varicella (2 doses grades 5K–11 for 2025–26; 1 dose for grade 12; 2026–27 adds 2 doses for grade 12)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "South Carolina permits medical and religious exemptions under S.C. Code § 44-29-180 and Regulation 61-8. Medical exemptions must be completed by a licensed physician (MD or DO). Religious exemptions require documentation of sincerely held religious beliefs. No philosophical or personal belief exemption exists."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "South Carolina requires DTaP, Polio, MMR, Hepatitis B, Hepatitis A (grades 5K–5, expanding to 6th by 2026–27), and Varicella for school entry (grades 5K–12). A Tdap booster is required for grades 7–12. The 2025–26 changes added Tdap for grades 7–12 and expanded Hepatitis A to grade 5; the 2026–27 cycle further adds 2 doses of varicella for 12th graders and Hepatitis A to grade 6. Medical and religious exemptions are available.",
+    "sources": [
+      "https://dph.sc.gov/health-wellness/child-teen-health/vaccine-requirements-info",
+      "https://dph.sc.gov/sites/scdph/files/Library/00022-ENG-ML.pdf",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "GA": {
+    "code": "GA",
+    "name": "Georgia",
+    "healthDeptName": "Georgia Department of Public Health",
+    "healthDeptUrl": "https://dph.georgia.gov/schoolvaccines",
+    "requiredVaccines": [
+      "DTaP (age-appropriate series)",
+      "Polio/IPV (age-appropriate series)",
+      "MMR (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (age-appropriate series)",
+      "Hepatitis A (required for school entry)",
+      "Tdap (1 dose; required for 7th grade entry and new enrollees in grades 8–12)",
+      "MenACWY (1 dose for 7th grade and new enrollees grades 8–12; booster required at 11th grade or on or after 16th birthday)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Georgia allows medical and religious exemptions. A religious exemption requires completion of a notarized Affidavit of Religious Objection to Immunization (Form 2208), filed with the school or childcare facility. No philosophical or personal belief exemption is available."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Georgia requires DTaP, Polio, MMR, Hepatitis B, Varicella, Hepatitis A, Tdap (7th grade entry), and MenACWY (7th grade plus new enrollees in grades 8–12, with a booster at 11th grade). All children through 12th grade must have a Georgia Certificate of Immunization (Form 3231) on file. Only medical and religious exemptions are permitted; religious exemptions require a completed notarized affidavit.",
+    "sources": [
+      "https://dph.georgia.gov/schoolvaccines",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/hepa-child-school-2025/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/menacwy-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "FL": {
+    "code": "FL",
+    "name": "Florida",
+    "healthDeptName": "Florida Department of Health — Immunization Program",
+    "healthDeptUrl": "https://www.floridahealth.gov/individual-family-health/immunization/parents-children-and-adolescents/",
+    "requiredVaccines": [
+      "DTaP (4–5 doses; Tdap booster for 7th grade)",
+      "Polio/IPV (4–5 doses)",
+      "MMR (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (2 doses for kindergarten and above)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Florida allows medical and religious exemptions. A religious exemption can be obtained when a parent or guardian objects on religious grounds. Florida does not permit philosophical or personal belief exemptions. Meningococcal and Hepatitis A are not required for K–12 attendance."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Florida requires DTaP, Polio, MMR, Hepatitis B, and Varicella for kindergarten through 12th grade attendance. Tdap is required for 7th grade entry. Documentation must be on Florida Form DH 680. Meningococcal and Hepatitis A vaccines are recommended but not mandated for K–12 attendance. Medical and religious exemptions are available.",
+    "sources": [
+      "https://www.floridahealth.gov/individual-family-health/immunization/parents-children-and-adolescents/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/hepb-child-school-2025/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/menacwy-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "AL": {
+    "code": "AL",
+    "name": "Alabama",
+    "healthDeptName": "Alabama Department of Public Health — Immunization Division",
+    "healthDeptUrl": "https://www.alabamapublichealth.gov/immunization/",
+    "requiredVaccines": [
+      "DTaP/DTP/DT (5 doses, or 4 if 4th dose given after 4th birthday)",
+      "Polio/IPV (4 doses, or 3 if 3rd dose given after 4th birthday)",
+      "MMR (2 doses measles, 1 mumps, 1 rubella — usually 2 doses MMR)",
+      "Varicella (required K–12; positive immunity test or documented disease acceptable)",
+      "Tdap (booster required for 6th grade entry)",
+      "Hepatitis B — not required for K–12 school attendance",
+      "Hepatitis A — not required for K–12 school attendance"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Alabama allows medical exemptions (issued by a physician) and religious exemptions (Alabama Certificate of Religious Exemption, obtainable only from a county health department after the parent/guardian submits a written objection and receives education on vaccination consequences). Philosophical, moral, or ethical exemptions are explicitly not recognized by state law."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Alabama requires DTaP, Polio, MMR, Varicella, and a Tdap booster (6th grade) for K–12 school attendance, documented on a state Certificate of Immunization. Hepatitis B and Hepatitis A are not mandated for school entry (only for childcare). Medical and religious exemptions are available; the religious exemption is issued exclusively by county health departments after an educational session.",
+    "sources": [
+      "https://www.alabamapublichealth.gov/immunization/",
+      "https://www.alabamapublichealth.gov/baldwin/school-immunizations.html",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "MS": {
+    "code": "MS",
+    "name": "Mississippi",
+    "healthDeptName": "Mississippi State Department of Health — Immunization Division",
+    "healthDeptUrl": "https://msdh.ms.gov/page/14,0,71,303.html",
+    "requiredVaccines": [
+      "DTaP (5 doses; Tdap booster for 7th grade entry)",
+      "Polio/IPV (4 doses)",
+      "Hepatitis B (3 doses; listed as 'Hepatitis' covering Hepatitis B series)",
+      "MMR (2 doses)",
+      "Varicella (2 doses; or documented history of disease/serological immunity)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Mississippi historically allowed only medical exemptions, making it one of the strictest states. In August 2023, a federal district court issued a permanent injunction (Judge Sul Ozerden) requiring Mississippi to provide a religious exemption option, ruling it unconstitutional to offer a secular (medical) exemption without an equivalent religious accommodation. Mississippi now accepts religious exemptions via MSDH's Form 122 process, signed by the State Epidemiologist or Deputy State Epidemiologist. No philosophical or personal belief exemption exists."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Mississippi requires DTaP, Polio, Hepatitis B, MMR, and Varicella for any student entering a public or private school (pre-K through 12th grade). A Tdap booster is required at 7th grade entry. Until 2023, Mississippi permitted only medical exemptions and was one of the strictest vaccine mandate states in the nation. A 2023 federal court permanent injunction now compels the state to accept religious exemptions, though the MSDH must grant them through a formal signed process.",
+    "sources": [
+      "https://msdh.ms.gov/page/14,0,71,303.html",
+      "https://msdh.ms.gov/msdhsite/index.cfm/14,2029,71,pdf/MS_School_Immunization_Requirements.pdf",
+      "https://www.prnewswire.com/news-releases/federal-court-restores-religious-exemption-to-vaccines-mandated-for-attending-school-in-mississippi-in-case-brought-by-siri--glimstad-llp-and-attorney-chris-wiest-301914148.html",
+      "https://www.pbs.org/newshour/health/mississippi-to-allow-religious-exemptions-for-childhood-vaccinations",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "TN": {
+    "code": "TN",
+    "name": "Tennessee",
+    "healthDeptName": "Tennessee Department of Health — Vaccine-Preventable Diseases and Immunization Program",
+    "healthDeptUrl": "https://www.tn.gov/health/immunization.html",
+    "requiredVaccines": [
+      "DTaP (4 doses for kindergarten; Tdap booster required for 7th grade entry)",
+      "Polio/IPV (4 doses; final dose on or after 4th birthday)",
+      "MMR (2 doses of each antigen, usually 2 MMR doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (2 doses for kindergarten and above; or credible history of disease)",
+      "Hepatitis A (2 doses; required for kindergarten entry from July 2011 onward)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Tennessee allows medical exemptions (specific vaccines medically exempted must be indicated by a physician or authorized public health nurse on the Official Immunization Certificate) and religious exemptions (a signed statement by the parent/guardian that vaccination conflicts with their religious tenets or practices). No philosophical or personal belief exemption is permitted. Requirements are codified in TDH Health Rules Chapter 1200-14-1."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Tennessee requires DTaP, Polio, MMR, Hepatitis B, Varicella, and Hepatitis A for kindergarten through 12th grade. Tdap is required for 7th grade entry; new enrollees in grades other than K or 7th also need Hepatitis B and 2 doses of Varicella. An Official Immunization Certificate (available through TennIIS) is required for all enrolled students. Medical and religious exemptions are available; no philosophical exemption exists.",
+    "sources": [
+      "https://www.tn.gov/health/immunization.html",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/hepa-child-school-2025/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/tdap-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "KY": {
+    "code": "KY",
+    "name": "Kentucky",
+    "healthDeptName": "Kentucky Cabinet for Health and Family Services — Immunization Branch",
+    "healthDeptUrl": "https://chfs.ky.gov/agencies/dph/dehp/Pages/immunization.aspx",
+    "requiredVaccines": [
+      "DTaP (4–5 doses; Tdap booster required at 6th grade entry, ages 11–12)",
+      "Polio/IPV (3–4 doses)",
+      "MMR (2 doses)",
+      "Hepatitis B (2–3 doses)",
+      "Hepatitis A (2 doses; required K–12 per 902 KAR 2:060)",
+      "Varicella (2 doses; or documented history of diagnosed chickenpox)",
+      "MenACWY (1 dose at 6th grade / ages 11–15; booster at age 16+)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Kentucky allows medical and religious exemptions under 902 KAR 2:060. Religious exemptions require a written statement from a parent or guardian. No philosophical or personal belief exemption is available. Requirements were last updated in June 2017 (amendments to 902 KAR 2:060); current requirements remain in effect as of January 2026 per CHFS FAQ."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Kentucky requires DTaP, Polio, MMR, Hepatitis B, Hepatitis A, Varicella, and MenACWY for school attendance (kindergarten through 12th grade), codified in 902 KAR 2:060. A Tdap booster is required at 6th grade entry (ages 11–15) and a MenACWY booster at age 16. Medical and religious exemptions are available; philosophical exemptions are not. A Commonwealth of Kentucky Certificate of Immunization Status (EPID-230) is required for enrollment.",
+    "sources": [
+      "https://chfs.ky.gov/agencies/dph/dehp/Pages/immunization.aspx",
+      "https://www.chfs.ky.gov/agencies/dph/dehp/imm/KentuckyImmunizationRequirementsSchoolAge.pdf",
+      "https://www.chfs.ky.gov/agencies/dph/dehp/Documents/Kentucky_School_Immunization_Requirements_FAQ.pdf",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/hepa-child-school-2025/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/menacwy-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "LA": {
+    "code": "LA",
+    "name": "Louisiana",
+    "healthDeptName": "Louisiana Department of Health — Immunization Program",
+    "healthDeptUrl": "https://ldh.la.gov/immunization-program/school-attendance-vaccine-requirements",
+    "requiredVaccines": [
+      "DTaP (5 doses; 4 acceptable if 4th dose given at age 4+)",
+      "Polio/IPV (4 doses; 3 acceptable if 3rd dose given at age 4+)",
+      "MMR (2 doses)",
+      "Hepatitis A (2 doses; required starting at kindergarten entry)",
+      "Hepatitis B (3 doses)",
+      "Varicella (2 doses)",
+      "Tdap (1 dose; required starting at 6th grade entry or for any student ≥11 years)",
+      "MenACWY (1 dose starting at 6th grade or ≥11 years; 2nd dose at 11th grade or ≥16 years)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Louisiana's statute (RS 17:170 Sec E) uses the term 'written dissent' without specifying religious or personal grounds, but the LDH website and exemption form explicitly allow medical, religious, or philosophical reasons. Parents simply submit a written statement with the child's name and date of birth to the school or daycare; all requests are automatically granted without scrutiny. No notarization is required. The NCSL notes that Louisiana does not clearly define the exemption type in statute but the LDH clarifies it covers religious and philosophical grounds."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Louisiana requires DTaP, Polio, MMR, Hepatitis A, Hepatitis B, Varicella, Tdap (6th grade or age ≥11), and MenACWY (6th grade with a booster at 11th grade) for school entry under RS 17:170. Louisiana's exemption process is notably broad: a parent's simple written statement claiming medical, religious, or philosophical objection is automatically accepted, with no verification or notarization required. This broad philosophical/personal belief opt-out — formalized through LDH guidance — makes Louisiana one of the most permissive exemption states.",
+    "sources": [
+      "https://ldh.la.gov/immunization-program/school-attendance-vaccine-requirements",
+      "https://ldh.la.gov/page/immunization-exemptions",
+      "https://ldh.la.gov/assets/oph/Center-PHCH/Center-PH/immunizations/2023-2024-Immunization_Guide_for_Louisiana_Schools.pdf",
+      "https://ldh.la.gov/assets/oph/Center-PHCH/Center-PH/immunizations/statement-of-exemption-from-immunizations.pdf",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "AR": {
+    "code": "AR",
+    "name": "Arkansas",
+    "healthDeptName": "Arkansas Department of Health — Immunization Section",
+    "healthDeptUrl": "https://healthy.arkansas.gov/programs-services/community-family-child-health/immunizations/",
+    "requiredVaccines": [
+      "DTaP/DTP/DT (4 doses for kindergarten; Tdap required for ages ≥11 as of September 1)",
+      "Polio/IPV (3–4 doses)",
+      "MMR (2 doses; both on or after 1st birthday)",
+      "Hepatitis B (3 doses)",
+      "Hepatitis A (1 dose for kindergarten; 1 dose for Grade 1)",
+      "Varicella (2 doses; medical professional history of disease acceptable in lieu of vaccine)",
+      "MenACWY (1 dose for 7th grade; 2nd dose at age 16)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Arkansas explicitly allows medical, religious, and philosophical exemptions under Ark. Code Ann. § 6-18-702 and the Arkansas State Board of Health rules (effective September 1, 2014). All three exemption types require an annual application with a notarized statement, completion of a DOH educational component on vaccine risks and benefits, and an informed consent signature. All exemptions are granted by the Arkansas Department of Health, not by the school. Non-immunized students may be excluded during disease outbreaks for 21 days or longer."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Arkansas requires DTaP, Polio, MMR, Hepatitis B, Hepatitis A, Varicella, and MenACWY for K–12 attendance. A Tdap dose is required for students age 11 and older (as of September 1 of the school year). Arkansas is one of the 16 states with a philosophical exemption, but the exemption process is rigorous — annual application, notarized statement, mandatory state-provided education on vaccine risks, and informed consent. Exempted students may be excluded from school during outbreaks.",
+    "sources": [
+      "https://healthy.arkansas.gov/programs-services/community-family-child-health/immunizations/",
+      "https://healthy.arkansas.gov/wp-content/uploads/ImmunizationRequirements.pdf",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/hepa-child-school-2025/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/menacwy-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://csgsouth.org/wp-content/uploads/HSPS-Converted-IR_Religious-Vaccine-Exemptions.pdf"
+    ]
+  },
+  "MO": {
+    "code": "MO",
+    "name": "Missouri",
+    "healthDeptName": "Missouri Department of Health and Senior Services — Bureau of Immunizations",
+    "healthDeptUrl": "https://health.mo.gov/living/wellness/immunizations/schoolrequirements.php",
+    "requiredVaccines": [
+      "DTaP/DTP/DT (4+ doses through grade 7; Tdap required grades 8–12)",
+      "Polio/IPV (3+ doses)",
+      "MMR (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (2 doses; or documented history of disease)",
+      "MenACWY — Meningococcal Conjugate (1 dose grades 8–11; 2 doses grade 12, unless first dose given at age ≥16)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Missouri allows medical and religious exemptions for both K–12 schools and childcare under Section 167.181 RSMo. A philosophical/personal belief exemption exists but is limited to childcare settings only — it does not apply to K–12 school attendance. The immunize.org 2025 table notes 'personal belief: childcare only' for Missouri. For K–12 schools, only medical and religious exemptions are valid. Personal-belief exemption applies to childcare only, not K-12 schools."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Missouri requires DTaP/Tdap, Polio, MMR, Hepatitis B, Varicella, and MenACWY for K–12 school attendance, per 19 CSR 20-28.010 and Section 167.181 RSMo. Tdap replaces DTaP for grades 8–12, and MenACWY is required for grades 8–12 (2 doses by grade 12). Medical and religious exemptions are available for K–12; a philosophical exemption applies only in childcare settings. Hepatitis A is not required for K–12 school entry.",
+    "sources": [
+      "https://health.mo.gov/living/wellness/immunizations/schoolrequirements.php",
+      "https://health.mo.gov/living/wellness/immunizations/pdf/2026-school-requirements.pdf",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/menacwy-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-data-2025.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "OH": {
+    "code": "OH",
+    "name": "Ohio",
+    "healthDeptName": "Ohio Department of Health – Immunization Program",
+    "healthDeptUrl": "https://odh.ohio.gov/wps/portal/gov/odh/know-our-programs/immunization",
+    "requiredVaccines": [
+      "DTaP/Tdap (4–5 doses K–6; 1 Tdap dose for grades 7–12 on or after 10th birthday)",
+      "Polio/IPV (3–4 doses; final dose on or after 4th birthday)",
+      "MMR – Measles, Mumps, Rubella (2 doses)",
+      "Hepatitis B (3-dose series)",
+      "Varicella/Chickenpox (2 doses)",
+      "Meningococcal ACWY (1 dose grades 7–11; 2nd dose required before grade 12 entry, on or after 16th birthday)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Ohio requires students in grades K–12 to be vaccinated against 10 vaccine-preventable diseases, covering DTaP/Tdap, polio, MMR (measles, mumps, rubella), Hepatitis B, varicella, and meningococcal disease. Dose requirements vary by grade level. Students who are not compliant and lack an exemption may attend school for no more than 14 days before exclusion.",
+    "sources": [
+      "https://odh.ohio.gov/wps/wcm/connect/gov/8e6d4c5d-7b45-4a0a-80cb-a1d8d00f4073/Directors-Journal-School-Requirements.pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE.Z18_K9I401S01H7F40QBNJU3SO1F56-8e6d4c5d-7b45-4a0a-80cb-a1d8d00f4073-nLPR5L3",
+      "http://schoolreporting.odh.ohio.gov/SchoolReporting/documents/2024-2025%20FAQ%20School%20Immunization%20Summary%20Reporting.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "IN": {
+    "code": "IN",
+    "name": "Indiana",
+    "healthDeptName": "Indiana Department of Health – Immunization Division",
+    "healthDeptUrl": "https://www.in.gov/health/immunization/",
+    "requiredVaccines": [
+      "Hepatitis B (3 doses, all grade levels)",
+      "DTaP (5 doses K–12) + Tdap (1 dose grades 6–12)",
+      "Polio/IPV (4 doses; final dose on or after 4th birthday)",
+      "MMR – Measles, Mumps, Rubella (2 doses)",
+      "Varicella/Chickenpox (2 doses; physician-documented disease history acceptable)",
+      "Hepatitis A (2 doses, all grade levels)",
+      "Meningococcal ACWY/MCV4 (1 dose grades 6–11; 2 doses grade 12)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Indiana requires vaccines for seven diseases for all grade levels, including the addition of Hepatitis A (required since 2020–21). Meningococcal vaccine is required beginning in 6th grade. A single Tdap dose is required at 6th grade entry. Students without documentation or a valid exemption may not attend school beyond the first day absent a school-issued waiver of up to 20 days.",
+    "sources": [
+      "https://www.in.gov/health/files/2025-26-School-Immunization-Requirements.pdf",
+      "https://www.in.gov/health/files/FAQs.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "IL": {
+    "code": "IL",
+    "name": "Illinois",
+    "healthDeptName": "Illinois Department of Public Health – Immunization Program",
+    "healthDeptUrl": "https://dph.illinois.gov/topics-services/prevention-wellness/immunization.html",
+    "requiredVaccines": [
+      "DTaP/Tdap (4–5 doses K–12; 1 Tdap dose required at grade 6 entry for students ≥11 years, and for grades 7–12 if not already received)",
+      "Polio/IPV (3–4 doses; progressive requirement – 4 doses required K–9 as of 2026–27)",
+      "MMR – Measles, Mumps, Rubella (2 doses, K–12)",
+      "Hepatitis B (3 doses grades 6–12; not required K–5)",
+      "Varicella/Chickenpox (2 doses, all grade levels)",
+      "Meningococcal ACWY (1 dose at grade 6 entry on or after 11th birthday; 2 doses before grade 12 entry with 2nd dose on or after 16th birthday)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Illinois requires immunization against diphtheria, pertussis, tetanus, polio, measles, mumps, rubella, hepatitis B (grades 6–12), varicella, and meningococcal disease for school attendance. The state tracks coverage for 11 required vaccines annually and reported 95%+ rates for all but meningococcal in 2025–26. Hepatitis B is not required for K–5 students.",
+    "sources": [
+      "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/prevention-wellness/immunization/immunization-requirements-2026-2027.pdf",
+      "https://dph.illinois.gov/topics-services/prevention-wellness/immunization/back-to-school-immunizations.html",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "MI": {
+    "code": "MI",
+    "name": "Michigan",
+    "healthDeptName": "Michigan Department of Health and Human Services – Immunization Program",
+    "healthDeptUrl": "https://www.michigan.gov/mdhhs/adult-child-serv/childrenfamilies/immunizations/public/schoolchildcare",
+    "requiredVaccines": [
+      "DTaP (4 doses K entry; 1 Tdap dose required at 7th grade entry or older, at ≥11 years)",
+      "Polio/IPV (4 doses; or 3 doses if 3rd dose was on or after 4th birthday)",
+      "MMR – Measles, Mumps, Rubella (2 doses at ≥12 months)",
+      "Hepatitis B (3 doses)",
+      "Varicella/Chickenpox (2 doses at ≥12 months; lab immunity or history of disease acceptable)",
+      "Meningococcal ACWY/MCV4 (1 dose at 7th grade entry or older, at ≥11 years)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Michigan requires school-entry immunization documentation at kindergarten and 7th grade, and for all students newly enrolling in a district. Required vaccines for K entry include DTaP, polio, MMR, Hepatitis B, and varicella; 7th grade adds Tdap and MenACWY. Non-medical (philosophical/religious) waivers require a certified form obtained after a mandatory education session at the local health department.",
+    "sources": [
+      "https://www.michigan.gov/mde/-/media/Project/Websites/mde/ohns/School-Health-and-Safety/Vaccines-Required-for-School-Entry-in-Michigan.pdf",
+      "https://www.michigan.gov/mdhhs/adult-child-serv/childrenfamilies/immunizations/public/schoolchildcare",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "WI": {
+    "code": "WI",
+    "name": "Wisconsin",
+    "healthDeptName": "Wisconsin Department of Health Services – Immunization Program",
+    "healthDeptUrl": "https://www.dhs.wisconsin.gov/immunization/reqs.htm",
+    "requiredVaccines": [
+      "DTaP/DTP/DT (4 doses K–12; one dose must be on or after 4th birthday)",
+      "Tdap (1 dose grades 7–12, required since 2023–24 school year)",
+      "Polio/IPV (4 doses; or 3 if 3rd dose on or after 4th birthday)",
+      "MMR – Measles, Mumps, Rubella (2 doses)",
+      "Varicella/Chickenpox (2 doses; physician-documented disease history acceptable)",
+      "Hepatitis B (3 doses)",
+      "Meningococcal ACWY (1 dose at 7th grade entry; 2nd dose at 12th grade entry; required since 2024–25 school year)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Wisconsin requires vaccines against seven disease categories for K–12 students. Meningococcal vaccine was added at 7th grade (and a booster at 12th grade) beginning in the 2024–25 school year. Tdap was moved to 7th grade entry (from 6th) in 2023–24. Waivers for health, religious, or personal conviction reasons remain available via a written statement.",
+    "sources": [
+      "https://www.dhs.wisconsin.gov/publications/p4/p44545.pdf",
+      "https://www.dhs.wisconsin.gov/immunization/reqs.htm",
+      "https://www.dhs.wisconsin.gov/publications/p44021.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "MN": {
+    "code": "MN",
+    "name": "Minnesota",
+    "healthDeptName": "Minnesota Department of Health – Immunization Program",
+    "healthDeptUrl": "https://www.health.state.mn.us/people/immunize/",
+    "requiredVaccines": [
+      "DTaP/DTP (5 doses for K entry if 4th dose before 4th birthday; 4 doses if 4th on or after 4th birthday; 3 doses for students age 7+)",
+      "Polio/IPV (4 doses for K entry, or 3 if 3rd dose on or after 4th birthday; 3 doses for students age 7+)",
+      "MMR – Measles, Mumps, Rubella (2 doses; 1 dose acceptable for students age 7+)",
+      "Hepatitis B (3 doses; required for K entry starting 2000–01, grade 7 starting 2001–02)",
+      "Varicella/Chickenpox (2 doses; required per MN Administrative Rules 4604)",
+      "Haemophilus influenzae type b/Hib (required for children under 5; not required age 5+)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": false,
+      "philosophical": true,
+      "notes": "Minnesota's non-medical exemption is a broad 'conscientious belief' provision."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Minnesota requires immunization against measles, mumps, rubella, diphtheria, tetanus, pertussis, polio, Hib (under age 5), and hepatitis B for enrollment in K–12 schools, with varicella added under administrative rules. Minnesota's sole non-medical exemption is a broadly worded 'conscientious belief' exemption requiring a notarized parental statement. There is no separate religious exemption category; the conscientious belief provision encompasses religious objections.",
+    "sources": [
+      "https://www.revisor.mn.gov/statutes/cite/121A.15",
+      "https://www.health.state.mn.us/people/immunize/basics/kids.html",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "IA": {
+    "code": "IA",
+    "name": "Iowa",
+    "healthDeptName": "Iowa Department of Health and Human Services – Immunization Program",
+    "healthDeptUrl": "https://hhs.iowa.gov/health-prevention/vaccines-immunizations",
+    "requiredVaccines": [
+      "DTaP/Tdap (5 doses with ≥1 on or after 4th birthday; or 4 if 4th dose on or after 4th birthday; plus 1 Tdap dose on or after age 10 for grades 7+)",
+      "Polio/IPV (4 doses with ≥1 on or after 4th birthday; or 3 if 3rd dose on or after 4th birthday)",
+      "Measles/Rubella – part of MMR (2 doses; note Iowa statute cites measles/rubella specifically; mumps included via ACIP schedule)",
+      "Hepatitis B (3 doses)",
+      "Varicella/Chickenpox (2 doses; reliable history of natural disease acceptable)",
+      "Meningococcal ACWY (1 dose on or after age 10 for grades 7–11; 2 doses for grade 12 with 1 dose on or after age 16)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Iowa requires school immunization for DTaP/Tdap, polio, measles/rubella (MMR), hepatitis B, varicella, and meningococcal disease. Tdap is required starting grade 7, and meningococcal vaccine from grade 7 onward with a booster for grade 12. Only medical and religious (not philosophical) exemptions are permitted; students without documentation may not attend on the first day.",
+    "sources": [
+      "https://hhs.iowa.gov/media/15137/download?inline",
+      "https://hhs.iowa.gov/media/16888/download?inline",
+      "https://hhs.iowa.gov/health-prevention/vaccines-immunizations",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "KS": {
+    "code": "KS",
+    "name": "Kansas",
+    "healthDeptName": "Kansas Department of Health and Environment – Immunization Program",
+    "healthDeptUrl": "https://www.kdhe.ks.gov/324/Immunization-Regulations-Recommendations",
+    "requiredVaccines": [
+      "DTaP (5 doses; 4 acceptable if 4th dose on or after 4th birthday) + Tdap (1 dose at grade 7 entry, ages 11–12)",
+      "Polio/IPV (4 doses; 3 acceptable if 3rd dose on or after 4th birthday and ≥6 months after previous dose)",
+      "MMR – Measles, Mumps, Rubella (2 doses)",
+      "Hepatitis A (2 doses; minimum 6-month interval between doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella/Chickenpox (2 doses; no doses required if disease history documented by licensed physician)",
+      "Meningococcal ACWY/MCV4 (1 dose at grade 7 entry, ages 11–12; 2nd dose at grade 11 entry, ages 16–18)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Kansas requires immunization against eight diseases for school attendance, including the relatively broad requirement of both Hepatitis A and Hepatitis B. Meningococcal vaccine is required at 7th and 11th grade entries, phased in fully by 2024–25. Children with approved religious or medical exemptions may be excluded from school during an outbreak of a vaccine-preventable disease.",
+    "sources": [
+      "https://www.kdhe.ks.gov/DocumentCenter/View/21272/2025-2026-School-Requirement-K-12-PDF?bidId=",
+      "https://www.kdhe.ks.gov/DocumentCenter/View/21273/2025-2026-Blank-KCI-PDF?bidId=",
+      "https://www.kdhe.ks.gov/DocumentCenter/View/1233/Kansas-Statutes-Related-to-School-Immunizations-PDF",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "NE": {
+    "code": "NE",
+    "name": "Nebraska",
+    "healthDeptName": "Nebraska Department of Health and Human Services – Immunization Program",
+    "healthDeptUrl": "https://dhhs.ne.gov/Pages/Licensed-Child-Care-Immunization.aspx",
+    "requiredVaccines": [
+      "DTaP/DTP/DT/Td (3 doses with ≥1 on or after 4th birthday for K/1st entry) + Tdap (1 dose for 7th grade entry, on or after age 7)",
+      "Polio/IPV (3 doses)",
+      "MMR – Measles, Mumps, Rubella (2 doses, first on or after 12 months)",
+      "Hepatitis B (3 doses pediatric; or 2-dose adult series for students ages 11–15)",
+      "Varicella/Chickenpox (2 doses; parent/guardian written documentation of disease history, including year, is acceptable)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Personal-belief exemption applies to childcare only."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Nebraska requires immunization against five disease categories for K–12 school attendance (DTaP, polio, MMR, Hepatitis B, and varicella). Tdap is additionally required at 7th grade. The state does not require Hepatitis A or Meningococcal for K–12. Exemptions are limited to medical grounds and notarized religious affidavits; the affidavit must be re-submitted annually.",
+    "sources": [
+      "https://dhhs.ne.gov/Pages/Licensed-Child-Care-Immunization.aspx",
+      "https://dhhs.ne.gov/Immunization/School-Summary-RR-English.pdf",
+      "https://dhhs.ne.gov/MCAH/Title%20173%20Chapter%203.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "SD": {
+    "code": "SD",
+    "name": "South Dakota",
+    "healthDeptName": "South Dakota Department of Health – Immunization Program",
+    "healthDeptUrl": "https://doh.sd.gov/topics/immunizations-vaccinations/immunizations-required-for-sd-school-entry/",
+    "requiredVaccines": [
+      "DTaP (4+ doses with ≥1 on or after 4th birthday; 5 doses if all given before age 4) + Tdap (1 dose at 6th grade entry if student is age 11)",
+      "Polio/IPV (4+ doses with ≥1 on or after 4th birthday; or 3 doses if 3rd dose on or after 4th birthday and ≥6 months after 2nd dose)",
+      "MMR – Measles, Mumps, Rubella (2 doses; first on or after 12 months)",
+      "Varicella/Chickenpox (2 doses; parent/guardian-signed disease history acceptable)",
+      "Meningococcal ACWY/MCV4 (1 dose at 6th grade entry if student is age 11)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "South Dakota requires immunization against five diseases for K–12 school attendance: DTaP, polio, MMR, varicella, and (from 6th grade) Tdap and meningococcal vaccine. Notably, Hepatitis A and Hepatitis B are recommended but not required. Only medical and religious exemptions are permitted; no philosophical exemptions are available.",
+    "sources": [
+      "https://doh.sd.gov/topics/immunizations-vaccinations/immunizations-required-for-sd-school-entry/",
+      "https://doh.sd.gov/media/opqgm32d/kindergartenvaccinationrequirements.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "ND": {
+    "code": "ND",
+    "name": "North Dakota",
+    "healthDeptName": "North Dakota Department of Health and Human Services – Immunization Program",
+    "healthDeptUrl": "https://www.hhs.nd.gov/immunizations/schools-and-child-care",
+    "requiredVaccines": [
+      "DTaP/DTP/DT/Tdap/Td (5 doses K–12; ≥1 dose on or after 4th birthday; or 4 doses if 4th on or after 4th birthday)",
+      "Tdap (1 dose grades 7–12; on or after 11th birthday)",
+      "Polio/IPV (4 doses K–12; final dose on or after 4th birthday; or 3 if 3rd dose on or after 4th birthday)",
+      "MMR – Measles, Mumps, Rubella (2 doses K–12)",
+      "Hepatitis B (3 doses K–12)",
+      "Varicella/Chickenpox (2 doses K–12; 1 dose for grades 11–12 per older cohort rule; physician-signed disease history acceptable)",
+      "Meningococcal ACWY/MCV4 (1 dose grades 7–10; 2 doses grades 11–12; 2nd dose on or after 16th birthday)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "North Dakota requires immunization against six diseases for K–12 school attendance, with meningococcal vaccine added at 7th grade and a booster for grades 11–12. Tdap is required separately from the DTaP series, beginning at 7th grade. North Dakota is one of a minority of Midwest states permitting philosophical/moral exemptions alongside medical and religious exemptions.",
+    "sources": [
+      "https://www.hhs.nd.gov/health/diseases-conditions-and-immunization/immunizations/schools-and-child-care/k12requirements",
+      "https://www.hhs.nd.gov/immunizations/schools-and-child-care",
+      "https://ndlegis.gov/information/acdata/pdf/33-06-05.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "OK": {
+    "code": "OK",
+    "name": "Oklahoma",
+    "healthDeptName": "Oklahoma State Department of Health – Immunization Service",
+    "healthDeptUrl": "https://oklahoma.gov/health/services/personal-health/immunizations.html",
+    "requiredVaccines": [
+      "DTaP (5 doses K–12; 4 acceptable if 4th dose on or after 4th birthday) + Tdap (1 dose for grades 7–12)",
+      "Polio/IPV (4 doses; 3 acceptable if 3rd dose on or after 4th birthday and ≥6 months after previous dose)",
+      "MMR – Measles, Mumps, Rubella (2 doses)",
+      "Hepatitis A (2 doses; 6-month minimum interval)",
+      "Hepatitis B (3 doses; or 2-dose adult series for students ages 11–15)",
+      "Varicella/Chickenpox (1 dose K–6; 2 doses recommended; parent-reported disease history acceptable)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Oklahoma requires immunization for six disease categories for school attendance, including both Hepatitis A and Hepatitis B at all grade levels. A Tdap booster is required for grades 7–12. Oklahoma is one of the few Midwest states permitting philosophical/personal-belief exemptions; all non-medical exemptions require official OSDH portal approval, and exemptions expire and must be reapplied for at the 7th grade transition.",
+    "sources": [
+      "https://oklahoma.gov/content/dam/ok/en/health/health2/aem-documents/vital-records/forms/Guide%20To%20Immunization%20Requirements4224.pdf",
+      "https://oklahoma.gov/health/services/personal-health/immunizations.html",
+      "https://oklahoma.gov/health/backtoschool.html",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements"
+    ]
+  },
+  "TX": {
+    "code": "TX",
+    "name": "Texas",
+    "healthDeptName": "Texas Department of State Health Services (DSHS) – Immunization Unit",
+    "healthDeptUrl": "https://www.dshs.texas.gov/immunizations/school",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis)",
+      "Polio (IPV)",
+      "MMR (measles, mumps, rubella)",
+      "Hepatitis A (2 doses, K–6)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 2 doses)",
+      "Meningococcal ACWY (MenACWY, required at 7th grade entry and through 12th grade)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Texas allows a 'reasons of conscience' exemption (which includes religious belief). Parents must obtain and notarize a state-issued affidavit form from DSHS; the affidavit is valid for two years. No separate philosophical exemption form exists — the conscience exemption covers both religious and personal-belief objections. KFF and immunize.org both classify Texas as allowing 'Religious and Personal Belief' exemptions."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Texas law requires all public and private K–12 students to be vaccinated against diphtheria/tetanus/pertussis, polio, MMR, hepatitis A and B, varicella, and meningococcal disease, with doses scaled by grade level. Students entering 7th grade need a Tdap booster and a first MenACWY dose; 12th grade requires a second MenACWY dose. Exemptions are available for medical contraindications or 'reasons of conscience' (including religious belief), using a notarized DSHS affidavit. Exempt students may be excluded from school during a disease outbreak.",
+    "sources": [
+      "https://www.dshs.texas.gov/immunizations/school",
+      "https://www.dshs.texas.gov/immunizations/school/requirements",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "NM": {
+    "code": "NM",
+    "name": "New Mexico",
+    "healthDeptName": "New Mexico Department of Health – Immunization Program",
+    "healthDeptUrl": "https://www.nmhealth.org/about/phd/idb/imp/",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis)",
+      "Polio (IPV)",
+      "MMR (measles, mumps, rubella)",
+      "Hepatitis A (2 doses, phasing in through K–4)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 2 doses, K–10)",
+      "Meningococcal ACWY (MenACWY, required at 7th grade)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "New Mexico provides two types of religious exemptions under NMSA 24-5-3: (1) an affidavit from an officer of a recognized religious denomination whose teachings require reliance on prayer alone for healing, or (2) an affidavit from a parent/guardian whose individual religious beliefs prohibit vaccination. Exemptions must be filed with the local health authority and are valid up to nine months or through the end of the current school year. There is no secular philosophical exemption."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "New Mexico requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis A and B, varicella, and meningococcal disease (at 7th grade). Hepatitis A requirements are being phased in through 4th grade. Only medical and religious exemptions are permitted; parents must file a religious affidavit with the local health authority, renewable each school year. Unvaccinated students may be excluded during outbreaks.",
+    "sources": [
+      "https://www.nmhealth.org/about/phd/idb/imp/",
+      "https://www.nmhealth.org/about/phd/idb/imp/sreq",
+      "https://www.nmhealth.org/publication/view/policy/9104/",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "CO": {
+    "code": "CO",
+    "name": "Colorado",
+    "healthDeptName": "Colorado Department of Public Health and Environment (CDPHE) – Immunization Section",
+    "healthDeptUrl": "https://cdphe.colorado.gov/immunization",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis; Tdap booster required at 6th grade entry)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 2 doses)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Colorado combines religious and personal-belief objections under a single 'nonmedical exemption' category (CRS 25-4-901). To claim a nonmedical exemption, parents must annually submit a Certificate of Nonmedical Exemption accompanied either by a signature from an immunizing provider OR by completion of a state online education module. Exemptions expire June 30 each year. Immunize.org notes that 'Colorado: Religious and personal belief exemptions [are] combined under the category of nonmedical exemption.' Religious and personal-belief are combined as a single 'nonmedical exemption.'"
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Colorado law requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis B, and varicella. A Tdap booster is required at 6th grade entry. Both medical and nonmedical (religious or personal-belief) exemptions are available, but since SB 20-163 (2021), parents claiming a nonmedical exemption must complete an annual process — either obtaining a provider signature or completing a state online education module — and must renew each school year.",
+    "sources": [
+      "https://cdphe.colorado.gov/immunization",
+      "https://www.immunizecolorado.org/families-communities/school-vaccine-requirements/",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-map-2025.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "WY": {
+    "code": "WY",
+    "name": "Wyoming",
+    "healthDeptName": "Wyoming Department of Health – Immunization Program",
+    "healthDeptUrl": "https://health.wyo.gov/publichealth/immunization/",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis; Tdap booster required at 7th grade)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox)",
+      "Hib (Haemophilus influenzae type b; children under 5 only)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Wyoming statute (Wyo. Stat. § 21-4-309) authorizes waivers only for 'religious objection or medical contraindication.' The state explicitly does not allow philosophical exemptions: 'Wyoming statute does NOT allow for the authorization of waiver requests based on philosophical beliefs.' The Wyoming Department of Health confirms that waivers are granted by the State or County Health Officer upon written evidence of religious objection or medical contraindication."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Wyoming requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis B, varicella, and Hib (for children under 5). A Tdap booster is required at 7th grade. Only medical and religious exemptions are available; Wyoming statute explicitly prohibits philosophical exemptions. Unimmunized students with waivers are excluded during outbreaks of vaccine-preventable disease.",
+    "sources": [
+      "https://health.wyo.gov/publichealth/immunization/",
+      "https://health.wyo.gov/publichealth/immunization/immunization-exemptions/",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "MT": {
+    "code": "MT",
+    "name": "Montana",
+    "healthDeptName": "Montana Department of Public Health and Human Services (DPHHS) – Immunization Program",
+    "healthDeptUrl": "https://dphhs.mt.gov/publichealth/Immunization/childcareandschoolresources",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis; Tdap booster required at 7th grade entry)",
+      "Polio (IPV, 3–4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox)",
+      "Hib (Haemophilus influenzae type b; required for preschool/children under 5)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Montana Code § 20-5-405 provides a religious exemption requiring the student (or parent/guardian) to file an affidavit with the governing authority on a state-prescribed form, stating that immunization is contrary to their religious tenets and practices. No philosophical or personal-belief exemption exists. KFF and immunize.org both list Montana as allowing only a religious (non-medical) exemption."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Montana requires K–12 students to be immunized against DTaP/Tdap, polio, MMR, hepatitis B, varicella, and Hib (for young children). A Tdap booster is required at 7th grade. Medical and religious exemptions are permitted; religious exemptions require a notarized affidavit on a DPHHS-prescribed form. Philosophical exemptions are not allowed in Montana.",
+    "sources": [
+      "https://dphhs.mt.gov/publichealth/Immunization/childcareandschoolresources",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "ID": {
+    "code": "ID",
+    "name": "Idaho",
+    "healthDeptName": "Idaho Department of Health and Welfare – Immunization Program",
+    "healthDeptUrl": "https://healthandwelfare.idaho.gov/health/immunization/school-immunization-requirements",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis, 5 doses; Tdap booster at 7th grade)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis A (2 doses, for students born after Sept 1, 2005)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 2 doses, for students born after Sept 1, 2005)",
+      "Meningococcal ACWY (MenACWY, required at 7th grade and 12th grade)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Idaho Code § 39-4802 provides a broad exemption for any parent or guardian who submits a signed statement objecting to immunization 'on religious or other grounds.' The phrase 'or other grounds' effectively encompasses philosophical and personal-belief objections. The signed statement must include the child's name and date of birth, a statement of exemption for religious or other grounds, and the signature of the parent or guardian. KFF lists Idaho as allowing 'Religious and Personal Belief' exemptions."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Idaho requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis A and B, varicella, and meningococcal disease. Requirements scale by birth cohort and grade level, with Tdap and MenACWY boosters required at 7th grade and an additional MenACWY dose at 12th grade. Idaho allows broad non-medical exemptions: any parent may sign a statement objecting on 'religious or other grounds,' which effectively includes philosophical objections. Exempt students may be excluded during disease outbreaks.",
+    "sources": [
+      "https://healthandwelfare.idaho.gov/health/immunization/school-immunization-requirements",
+      "https://www.law.cornell.edu/regulations/idaho/IDAPA-16.02.15.100",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "UT": {
+    "code": "UT",
+    "name": "Utah",
+    "healthDeptName": "Utah Department of Health and Human Services – Immunization Program",
+    "healthDeptUrl": "https://immunize.utah.gov/school-immunization-requirements/",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis, 5 doses; Tdap booster at 7th grade, age 10+)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis A (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 2 doses)",
+      "Meningococcal ACWY (MenACWY, required at 7th grade, age 10+)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Utah Code § 53G-9-303 allows a 'personal or religious belief' exemption. A legally responsible individual (parent or guardian) submits a completed vaccination exemption form to the school. Since 2022, to receive the form, parents must either complete an online education module or receive an in-person consultation at a local health department. The exemption form's validity period depends on the student's school level and grade transitions. KFF lists Utah as 'Religious and Personal Belief.'"
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Utah requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis A and B, varicella, and meningococcal disease (at 7th grade). Both medical and personal/religious-belief exemptions are available; since 2022, parents seeking a non-medical exemption must complete an online education module or an in-person health department consultation before receiving the exemption form. Exemption forms have staggered validity tied to school-level transitions.",
+    "sources": [
+      "https://immunize.utah.gov/school-immunization-requirements/",
+      "https://epi.utah.gov/wp-content/uploads/Immunization-Guidebook-2025-2026.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "AZ": {
+    "code": "AZ",
+    "name": "Arizona",
+    "healthDeptName": "Arizona Department of Health Services (AZDHS) – Bureau of Immunization Services",
+    "healthDeptUrl": "https://www.azdhs.gov/preparedness/epidemiology-disease-control/immunization/index.php",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis, 5 doses; Tdap at age 11+ for 7th grade entry and older)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox; 1 dose at K–1st grade age, 2 doses at 7–10 years and older; note: Arizona requires only 1 dose for K-entry but 2 for older students)",
+      "Meningococcal ACWY (MenACWY, required at age 11+)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Arizona has an unusual split: ARS § 15-873 provides a 'personal belief' exemption for K–12 school entry, while the childcare regulations provide a religious exemption for childcare. For K–12, a parent submits a signed statement affirming they have received immunization information, understand the risks of non-immunization, and decline based on personal beliefs. The immunize.org 2025 PDF map notes: 'AZ: Religious exemption for childcare only, personal belief exemption for school (K–12) only.' In practice, KFF classifies Arizona as allowing both religious and personal belief exemptions across settings. Religious exemption applies to childcare; personal-belief exemption applies to K-12."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Arizona requires K–12 students to be vaccinated against hepatitis B, polio, MMR, varicella, DTaP/Tdap, and meningococcal ACWY (for students age 11 and older). Requirements are structured by age group (K–6 years, 7–10 years, 11+ years). For K–12 school entry, parents may claim a personal-belief exemption by submitting a signed acknowledgment form; for childcare, a religious exemption applies. Students without required vaccines may be excluded from school during communicable disease outbreaks.",
+    "sources": [
+      "https://www.azdhs.gov/preparedness/epidemiology-disease-control/immunization/index.php",
+      "https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/immunization/school-childcare/school-immunization-requirements.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-map-2025.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "NV": {
+    "code": "NV",
+    "name": "Nevada",
+    "healthDeptName": "Nevada Division of Public and Behavioral Health (DPBH) – Nevada State Immunization Program",
+    "healthDeptUrl": "https://www.dpbh.nv.gov/programs/immunizations/school-requirements/",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis, 5 doses; Tdap booster at 7th grade)",
+      "Polio (IPV/OPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis A (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 2 doses)",
+      "Meningococcal ACWY (MenACWY, required at 7th grade and 12th grade)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Nevada Revised Statutes § 392.437 allows a religious exemption when parents submit a written statement indicating their religious beliefs prohibit immunization. The statement must be submitted annually using a form provided by the Division of Public and Behavioral Health, and applies to both public and private schools. Nevada does not provide a philosophical or personal-belief exemption. KFF and immunize.org list Nevada as having only a religious non-medical exemption."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Nevada requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis A and B, varicella, and meningococcal ACWY (at 7th and 12th grade). Only medical and religious exemptions are permitted; religious exemption statements must be filed annually. There is no philosophical exemption. Unvaccinated or exempt students must be immunized or removed from school during outbreaks of contagious diseases.",
+    "sources": [
+      "https://www.dpbh.nv.gov/programs/immunizations/school-requirements/",
+      "https://www.nnph.org/programs-and-services/cchs/immunization-program/school-immunization-requirements.php",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "CA": {
+    "code": "CA",
+    "name": "California",
+    "healthDeptName": "California Department of Public Health (CDPH) – Immunization Branch",
+    "healthDeptUrl": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/School/Index.aspx",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis; 5 doses for K–6, Tdap booster at 7th grade)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 2 doses)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": false,
+      "philosophical": false,
+      "notes": "California eliminated all non-medical exemptions via SB 277 (2015, effective 2016), becoming one of only a handful of states that prohibit both religious and philosophical exemptions for school entry. A 2019 law (SB 276/714) further tightened the medical exemption process, requiring physician-issued medical exemptions to be approved by the California Department of Public Health for certain categories. Only medical exemptions signed by a California-licensed physician are valid. KFF, immunize.org, and NCSL all confirm California allows no non-medical exemption."
+    },
+    "exemptionCategory": "medical_only",
+    "summary": "California requires TK/K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis B, and varicella before school entry or 7th grade advancement. Since SB 277 took effect in 2016, California does not permit religious or philosophical exemptions — only physician-certified medical exemptions are recognized. This makes California one of a small number of states (along with Maine, New York, and West Virginia) with no non-medical exemption pathway for school entry.",
+    "sources": [
+      "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/School/shotsforschool.aspx",
+      "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/School/tk-12-immunizations.aspx",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "OR": {
+    "code": "OR",
+    "name": "Oregon",
+    "healthDeptName": "Oregon Health Authority (OHA) – Immunization Program",
+    "healthDeptUrl": "https://www.oregon.gov/oha/ph/preventionwellness/vaccinesimmunization/school/pages/index.aspx",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis, 5 doses; Tdap booster at 7th grade)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis A (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 1 dose)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Oregon allows broad non-medical exemptions under ORS 433.267. A parent may 'decline immunization' by submitting a signed state-prescribed form indicating which vaccines are declined and why (religious, philosophical, or other personal reason). Since 2013, parents seeking a non-medical exemption must either obtain a healthcare provider signature verifying they received counseling on vaccine risks and benefits, or complete a state online vaccine education module. KFF classifies Oregon as 'Religious and Personal Belief.' Oregon's non-medical exemption rate reached a record high of 10.9% of kindergarteners in 2025–26."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Oregon requires school students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis A and B, and varicella (plus Hib for young children). Both religious and philosophical/personal-belief exemptions are available, but since 2013 parents must document informed refusal — either by obtaining a healthcare provider signature or completing a state online education module. Oregon's non-medical exemption rate has been climbing and reached a record high of 10.9% in 2025–26.",
+    "sources": [
+      "https://www.oregon.gov/oha/ph/preventionwellness/vaccinesimmunization/school/pages/index.aspx",
+      "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/VACCINESIMMUNIZATION/GETTINGIMMUNIZED/Documents/SchBusEng25.pdf",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "WA": {
+    "code": "WA",
+    "name": "Washington",
+    "healthDeptName": "Washington State Department of Health (DOH) – Immunization Section",
+    "healthDeptUrl": "https://doh.wa.gov/you-and-your-family/immunization/immunization-requirements-school-and-childcare/k-12-school-immunization-requirements",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis, 5 doses K–12; Tdap at age 10+ for 7th–12th grade, updated for 2025–26)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 2 doses)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": true,
+      "notes": "Washington allows both religious and philosophical/personal-belief exemptions under RCW 28A.210.090. However, following a 2019 law (ESHB 1638), philosophical or personal-belief exemptions may NOT be used to exempt a child from the MMR (measles, mumps, rubella) vaccine — only medical or religious exemptions are valid for MMR. The immunize.org 2025 PDF map explicitly states: 'WA: Personal belief exemption not allowed for MMR.' For all other required vaccines, all three exemption types remain available. Personal-belief exemption is NOT allowed for the MMR vaccine."
+    },
+    "exemptionCategory": "medical_religious_philosophical",
+    "summary": "Washington requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis B, and varicella. Starting in 2025–26, Tdap is required at age 10+ for all 7th–12th grade students. Both religious and philosophical/personal-belief exemptions are generally available, with one important exception: since 2019, only medical or religious exemptions (not philosophical) are accepted for the MMR vaccine. This targeted reform was enacted in response to measles outbreak concerns.",
+    "sources": [
+      "https://doh.wa.gov/you-and-your-family/immunization/immunization-requirements-school-and-childcare/k-12-school-immunization-requirements",
+      "https://wfis.org/school-immunization-requirement-charts-for-2025-26/",
+      "https://www.lkstevens.wednet.edu/departments/health-services/immunizations",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.immunize.org/wp-content/uploads/laws/exemptions-ccsch-rqt-map-2025.pdf",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "AK": {
+    "code": "AK",
+    "name": "Alaska",
+    "healthDeptName": "Alaska Department of Health – Immunization Program",
+    "healthDeptUrl": "https://health.alaska.gov/en/resources/school-and-childcare-immunization-requirements/",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis; Tdap booster at 7th grade)",
+      "Polio (IPV)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis A (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, through 6th grade)",
+      "Hib (Haemophilus influenzae type b, under age 5 only)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Alaska regulations (4 AAC 06.055) provide a religious exemption, requiring a parent or guardian to submit a notarized affidavit affirming that immunization conflicts with the tenets and practices of the church or religious denomination of which the applicant is a member. The affidavit must be submitted to the school each year. No philosophical or personal-belief exemption exists in Alaska. KFF and immunize.org confirm Alaska allows only a religious non-medical exemption."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Alaska requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis A and B, varicella (through 6th grade), and Hib (for children under 5). Alaska is notable for requiring hepatitis A for all K–12 students. Medical and religious exemptions are permitted; the religious exemption requires an annual notarized affidavit. Philosophical exemptions are not available. Alaska's school immunization requirements were explicitly confirmed as unchanged following 2026 federal CDC schedule revisions.",
+    "sources": [
+      "https://health.alaska.gov/en/resources/school-and-childcare-immunization-requirements/",
+      "https://health.alaska.gov/media/fvchcabr/alaska-school-and-child-care-immunizations-requirements-packet.pdf",
+      "https://www.asdk12.org/departments/mental-health-and-student-supports/healthcare-services/immunizations",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "HI": {
+    "code": "HI",
+    "name": "Hawaii",
+    "healthDeptName": "Hawaii Department of Health – Immunization Branch",
+    "healthDeptUrl": "https://health.hawaii.gov/docd/vaccines-immunizations/school-health-requirements/",
+    "requiredVaccines": [
+      "DTaP/Tdap (diphtheria, tetanus, pertussis; Tdap booster at 7th grade)",
+      "Polio (IPV, 4 doses)",
+      "MMR (measles, mumps, rubella, 2 doses)",
+      "Hepatitis A (2 doses)",
+      "Hepatitis B (3 doses)",
+      "Varicella (chickenpox, 1–2 doses)",
+      "Meningococcal Conjugate (MCV, required at 7th grade)",
+      "HPV (Human Papillomavirus; required at 7th grade — Hawaii is one of only two states requiring HPV for K–12 entry)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": "Hawaii Revised Statutes § 302A-1156 provides a religious exemption when a parent, custodian, guardian, or person in loco parentis objects in writing on the ground that immunization conflicts with their good-faith religious tenets and practices. Requests based on objections to specific individual vaccines are not granted — the exemption must be comprehensive. A student who has turned 18 applies on their own behalf. During outbreak conditions, the exemption is suspended and unvaccinated students are excluded from school. No philosophical exemption exists. KFF lists Hawaii as having only a religious non-medical exemption."
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Hawaii requires K–12 students to be vaccinated against DTaP/Tdap, polio, MMR, hepatitis A and B, varicella, meningococcal conjugate (at 7th grade), and HPV (at 7th grade). Hawaii is notable for being one of only two states requiring HPV vaccination for school attendance, and also requires physical examinations and TB clearance at school entry and 7th grade. Only medical and religious exemptions are available; philosophical exemptions do not exist. During disease outbreaks, religious exemptions are suspended.",
+    "sources": [
+      "https://health.hawaii.gov/docd/vaccines-immunizations/school-health-requirements/",
+      "https://health.hawaii.gov/docd/vaccines-immunizations/school-health-requirements/sy-20-21/",
+      "https://vaxtoschoolhawaii.com",
+      "https://www.kff.org/state-health-policy-data/state-indicator/state-vaccine-requirements-for-children/",
+      "https://www.immunize.org/official-guidance/state-policies/vaccine-requirements/exemptions-child-school-2025/",
+      "https://www.ncsl.org/health/state-non-medical-exemptions-from-school-immunization-requirements",
+      "https://www.justia.com/education/school-immunization-exemption-laws-50-state-survey/"
+    ]
+  },
+  "PR": {
+    "code": "PR",
+    "name": "Commonwealth of Puerto Rico",
+    "healthDeptName": "Puerto Rico Department of Health (Departamento de Salud)",
+    "healthDeptUrl": "https://www.salud.pr.gov/",
+    "requiredVaccines": [
+      "DTaP (Diphtheria, Tetanus, Pertussis)",
+      "IPV (Polio)",
+      "MMR (Measles, Mumps, Rubella)",
+      "Hepatitis A",
+      "Hepatitis B",
+      "Varicella (Chickenpox)",
+      "PCV (Pneumococcal Conjugate)",
+      "Hib (Haemophilus influenzae type b)",
+      "HPV (Human Papillomavirus) — required for students ages 11–18 as of 2022",
+      "Meningococcal",
+      "Tdap (booster)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Puerto Rico requires full immunization for admission to any public or private school or preschool under Law No. 25 of 1983. The Secretary of Health sets the required vaccine schedule annually, aligned with CDC ACIP recommendations. Puerto Rico notably added HPV as a school-entry requirement in 2018 (expanded to ages up to 18 by 2022). Only medical and religious exemptions are permitted; philosophical or personal-belief exemptions are not allowed.",
+    "sources": [
+      "https://law.justia.com/codes/puerto-rico/title-twenty-four/part-i/chapter-7b/182d/",
+      "https://www.salud.pr.gov/menuInst/download/2093",
+      "https://www.immunizationmanagers.org/content/uploads/2023/06/Puerto-Rico-VAC-State-Profile_2023.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11281630/",
+      "https://www.cdc.gov/pcd/issues/2021/21_0035.htm",
+      "https://www.mso-pr.com/lo-que-el-proveedor-debe-conocer-acerca-de-las-vacunas/?lang=en"
+    ]
+  },
+  "GU": {
+    "code": "GU",
+    "name": "Territory of Guam",
+    "healthDeptName": "Guam Department of Public Health and Social Services (DPHSS) — Immunization Program",
+    "healthDeptUrl": "https://www.dphss.guam.gov/",
+    "requiredVaccines": [
+      "DTaP (Diphtheria, Tetanus, Pertussis)",
+      "IPV (Polio)",
+      "MMR (Measles, Mumps, Rubella)",
+      "Hepatitis A",
+      "Hepatitis B",
+      "Varicella (Chickenpox) — as of 2023 profile; check current DPHSS guidance",
+      "PCV (Pneumococcal Conjugate)",
+      "Hib (Haemophilus influenzae type b — required for Head Start students)",
+      "HPV (Human Papillomavirus) — being phased in starting school year 2027–2028 for grades 6, 9, and 12"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "Guam requires all students to be up to date with required immunizations prior to school enrollment, enforced under 10 GCA §3322. Minimum requirements include DTaP, IPV, MMR, Hepatitis B, and Hib (for Head Start). The Guam DPHSS announced in March 2026 that HPV vaccine will be added as a school-entry requirement beginning school year 2027–2028, starting with grades 6, 9, and 12. Medical and religious exemptions are available; no philosophical exemption is recognized.",
+    "sources": [
+      "https://getimmunizedguam.org/frequently-asked-questions-faqs",
+      "https://www.immunizationmanagers.org/content/uploads/2023/03/Guam-VAC-State-Profile_030123.pdf",
+      "https://go.opengovguam.com/uploads/news/news_1773289968_PR26-070%20DPHSS%20Announces%20New%20School%20Vaccine%20Requirement.pdf",
+      "https://www.fightcancer.org/releases/guam-cancer-advocates-applaud-adoption-hpv-vaccine-requirement",
+      "https://www.cdc.gov/iis/policy-legislation/guam.html"
+    ]
+  },
+  "VI": {
+    "code": "VI",
+    "name": "United States Virgin Islands",
+    "healthDeptName": "U.S. Virgin Islands Department of Health — Immunization Program",
+    "healthDeptUrl": "https://doh.vi.gov/programs/immunizations/",
+    "requiredVaccines": [
+      "Hepatitis B",
+      "DTaP (Diphtheria, Tetanus, Pertussis)",
+      "IPV (Polio)",
+      "MMR (Measles, Mumps, Rubella)",
+      "Varicella (Chickenpox) — 2 doses for kindergarten through grade 11",
+      "Meningococcal",
+      "Tdap — required for children age 11 and above"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "The U.S. Virgin Islands requires immunization for school entry under territorial health law, with the DOH Immunization Program issuing annual school-year requirements for providers. The 2022–2023 requirements mandate Hepatitis B, DTaP, Polio, MMR, Varicella (2 doses K–11), Meningococcal, and Tdap (age 11+). The USVI DOH website notes ongoing efforts to reduce exemptions and increase registry reporting. All three exemption types — medical, religious, and personal (via notarized statement) — appear to be available based on the DOH's own provider guidance document.",
+    "sources": [
+      "https://doh.vi.gov/programs/immunizations/",
+      "https://doh.vi.gov/wp-content/uploads/2018/01/2022_2023_Providers_Immunization_Requirements.pdf"
+    ]
+  },
+  "AS": {
+    "code": "AS",
+    "name": "Territory of American Samoa",
+    "healthDeptName": "American Samoa Department of Health — Immunization Division",
+    "healthDeptUrl": "https://www.asdohimmunize.org/",
+    "requiredVaccines": [
+      "DTaP (Diphtheria, Tetanus, Pertussis / whooping cough)",
+      "IPV (Polio)",
+      "MMR (Measles, Mumps, Rubella — including 'red measles' and rubella/German measles)",
+      "Hepatitis A",
+      "Hepatitis B",
+      "Varicella (Chickenpox)",
+      "PCV (Pneumococcal Conjugate)",
+      "Hib (Haemophilus influenzae type b)",
+      "Meningococcal (added via enforcement campaign circa 2019)",
+      "TB tine test (tuberculosis screening — required at enrollment per A.S.C.A. §16.0309)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": true,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_religious",
+    "summary": "American Samoa requires immunization prior to initial school enrollment under A.S.C.A. §16.0309. The statutory list includes measles, rubella, poliomyelitis, diphtheria, whooping cough, and tetanus, plus TB screening; the current DOH schedule (aligned with ACIP) expands this to the full childhood series. The DOH has periodically enforced the school-entry law with outreach campaigns, including a 2019 campaign for meningococcal vaccines and emergency MMR measures during the 2023 measles outbreak. Medical and religious exemptions are available; there is no general philosophical or personal-belief exemption. Detailed current requirements should be confirmed directly with the ASDoH Immunization Division.",
+    "sources": [
+      "https://www.ed.gov/birth-grade-12-education/school-choice/state-regulation-of-private-and-home-schools/american-samoa-state-regulation-of-private-and-home-schools",
+      "https://www.immunizationmanagers.org/content/uploads/2023/03/American-Samoa-VAC-State-Profile_030123.pdf",
+      "https://www.asdohimmunize.org/",
+      "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/98677/USA98677.pdf",
+      "https://www.talanei.com/2019/03/07/doh-extends-deadline-to-enforce-immunization-law/"
+    ]
+  },
+  "MP": {
+    "code": "MP",
+    "name": "Commonwealth of the Northern Mariana Islands (CNMI)",
+    "healthDeptName": "Commonwealth Healthcare Corporation (CHCC) — Division of Public Health Services / Immunization Program",
+    "healthDeptUrl": "https://www.chcc.health/immunization.php",
+    "requiredVaccines": [
+      "DTaP (Diphtheria, Tetanus, Pertussis)",
+      "IPV (Polio)",
+      "MMR (Measles, Mumps, Rubella)",
+      "Hepatitis A",
+      "Hepatitis B",
+      "Varicella (Chickenpox)",
+      "PCV (Pneumococcal Conjugate)",
+      "Hib (Haemophilus influenzae type b)"
+    ],
+    "exemptions": {
+      "medical": true,
+      "religious": false,
+      "philosophical": false,
+      "notes": ""
+    },
+    "exemptionCategory": "medical_only",
+    "summary": "CNMI requires parents to provide proof of all immunizations required by the Commonwealth Healthcare Corporation's Division of Public Health Services at the time of a child's first enrollment in any school (public or private), per the CNMI Education Act (P.L. 20-48, §1161). Failure to comply after a two-week notice is grounds for suspension until immunization standards are met. Only medical exemptions — with a physician's statement — are recognized; no religious or philosophical exemptions are codified. Authoritative current vaccine list data is limited in publicly available sources; contact CHCC's Immunization Program directly for the current required schedule.",
+    "sources": [
+      "https://www.chcc.health/immunization.php",
+      "https://www.immunizationmanagers.org/content/uploads/2023/03/Commonwealth-of-the-Northern-Mariana-Islands-VAC-State-Profile_030123.pdf",
+      "https://cnmileg.net/documents/PL%2020-48%20(HB%2020-88%20HD1%20SD3%20Education%20Act%20of%202017)pdf.pdf",
+      "https://www.ed.gov/cnmi-state-regulation-of-private-and-home-schools",
+      "https://pubmed.ncbi.nlm.nih.gov/17984714/"
+    ]
+  }
+}
