@@ -228,4 +228,8 @@
   overlay.addEventListener('click', function (ev) {
     if (ev.target === overlay) closeWindow();
   });
+
+  // Keep the copyright year current
+  var yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();

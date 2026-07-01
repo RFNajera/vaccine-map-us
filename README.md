@@ -52,10 +52,17 @@ is reconciled against the immunize.org state-exemptions table (Oct 2025).
 
 Each jurisdiction's pop-up lists the specific source URLs used.
 
-> ⚠️ **Disclaimer:** This is an educational tool. Vaccine laws change frequently —
-> including recent changes in states such as West Virginia, Mississippi, and
-> Louisiana. Always confirm current requirements with your official state or
-> territory health department. This is **not medical or legal advice**.
+## ⚠️ Disclaimers
+
+- **Educational tool only.** Vaccine laws change frequently — including recent changes
+  in states such as West Virginia, Mississippi, and Louisiana. Always confirm current
+  requirements with your official state or territory health department.
+- **No personal medical advice.** This site provides general information about school
+  vaccine policies. It does **not** give personal medical, health, or legal advice.
+  Consult a licensed healthcare provider for guidance about your own situation.
+- **No personal information collected.** This site collects no personal information.
+  It uses no cookies, no accounts, no analytics, no tracking, and no advertising.
+  All data is static and runs entirely in your browser — nothing is sent to any server.
 
 ## 🕹️ Running locally
 
@@ -71,4 +78,13 @@ file in some browsers, so a local server is recommended.)
 
 ## 📜 License
 
-MIT — free to use, adapt, and share for educational purposes.
+Licensed under the [**Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0)**](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
+
+You are free to share and adapt this work, provided that you:
+
+- **Attribution** — give appropriate credit and link to the license;
+- **NonCommercial** — do not use it for commercial purposes;
+- **ShareAlike** — distribute any derivatives under the same license.
+
+See the [LICENSE](LICENSE) file for full terms.

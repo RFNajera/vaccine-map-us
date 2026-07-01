@@ -307,7 +307,14 @@ body {
 
 /* ---------- Page footer ---------- */
 .page-foot { text-align:center; padding: 24px 16px 0; }
-.page-foot p { font-size: 16px; color: var(--mute); max-width: 640px; margin: 0 auto; line-height:1.5; }
+.page-foot p { font-size: 16px; color: var(--mute); max-width: 660px; margin: 0 auto 10px; line-height:1.5; }
+.page-foot strong { color: var(--nes-yellow); }
+.page-foot .license-note {
+  margin-top: 14px; padding-top: 12px; border-top: 2px dashed #3a2a8f;
+  color: var(--white);
+}
+.page-foot .license-note a { color: var(--nes-cyan); text-decoration: none; }
+.page-foot .license-note a:hover { color: #fff; text-decoration: underline; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 560px) {
