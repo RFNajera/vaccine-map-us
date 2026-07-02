@@ -7,11 +7,14 @@
 
   var DATA = {};
   var modalOpen = false;      // true while the pop-up window is showing
-  var suppressUntil = 0;      // timestamp; ignore tile taps until this time
+  // Touch devices get NO hover tooltip. On touch there is no real hover, so a
+  // tap that showed a cursor-following tooltip (with a link inside it) was the
+  // source of the "ghost tap opens the state below" bug. On touch, a tap goes
+  // straight to the modal, which is the only interactive surface.
+  var isTouch = false;
   var mapEl = document.getElementById('map');
   var tooltip = document.getElementById('tooltip');
   var ttName = document.getElementById('tt-name');
-  var ttLink = document.getElementById('tt-link');
   var overlay = document.getElementById('overlay');
   var winCode = document.getElementById('win-code');
   var winTitle = document.getElementById('win-title');
@@ -58,23 +61,35 @@
       tile.setAttribute('aria-label',
         d.name + '. Exemptions: ' + exemptionSummary(d) + '. Press Enter for vaccine rules.');
 
-      // Hover / focus -> tooltip
-      tile.addEventListener('mouseenter', function (e) { showTooltip(code, e); });
-      tile.addEventListener('mousemove', positionTooltip);
+      // As soon as a touch is detected on a tile, remember this is a touch
+      // device and never show the hover tooltip again.
+      tile.addEventListener('touchstart', function () {
+        isTouch = true;
+        hideTooltip();
+      }, { passive: true });
+
+      // Hover (mouse only) -> informational tooltip (no link inside it).
+      tile.addEventListener('mouseenter', function (e) {
+        if (isTouch) return;
+        showTooltip(code, e);
+      });
+      tile.addEventListener('mousemove', function (e) {
+        if (isTouch) return;
+        positionTooltip(e);
+      });
       tile.addEventListener('mouseleave', hideTooltip);
-      tile.addEventListener('focus', function () { showTooltipAtTile(code, tile); });
+      // Keyboard focus -> tooltip anchored to the tile (works for everyone).
+      tile.addEventListener('focus', function () {
+        if (isTouch) return;
+        showTooltipAtTile(code, tile);
+      });
       tile.addEventListener('blur', hideTooltip);
 
-      // Activate -> modal.
-      // Guard against (a) taps while the modal is open and (b) ghost taps that
-      // fire right after the modal closes. Both caused the wrong state to open
-      // on mobile when a tap leaked through to the tile behind the overlay.
+      // Activate -> modal. A tap/click always opens THIS tile's window.
+      // (Nothing else is clickable on the tile, so there is no ghost-link.)
       tile.addEventListener('click', function (ev) {
-        if (modalOpen || Date.now() < suppressUntil) {
-          ev.preventDefault();
-          ev.stopPropagation();
-          return;
-        }
+        if (modalOpen) { ev.preventDefault(); return; }
+        hideTooltip();
         openWindow(code);
       });
 
@@ -100,7 +115,6 @@
     var d = DATA[code];
     if (!d) return;
     ttName.textContent = d.name;
-    ttLink.href = d.healthDeptUrl || '#';
     tooltip.hidden = false;
     if (e) positionTooltip(e);
   }
@@ -108,7 +122,6 @@
     var d = DATA[code];
     if (!d) return;
     ttName.textContent = d.name;
-    ttLink.href = d.healthDeptUrl || '#';
     tooltip.hidden = false;
     var r = tile.getBoundingClientRect();
     placeTooltip(r.left + r.width / 2, r.top);
@@ -218,9 +231,6 @@
     overlay.hidden = true;
     modalOpen = false;
     document.body.classList.remove('modal-open');
-    // Block any ghost tap that fires just after the overlay disappears from
-    // re-activating a tile that happened to be beneath the tap point.
-    suppressUntil = Date.now() + 450;
     document.removeEventListener('keydown', onKeydown);
     var sel = mapEl.querySelector('.tile.selected');
     if (sel) sel.classList.remove('selected');

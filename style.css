@@ -179,11 +179,7 @@ body {
   font-family:'Press Start 2P', monospace; font-size: 11px;
   color: var(--nes-yellow); margin-bottom: 6px; line-height:1.4;
 }
-.tooltip .tt-link {
-  display:inline-block; font-size: 17px; color: var(--nes-cyan);
-  text-decoration: none; letter-spacing:1px;
-}
-.tooltip .tt-hint { font-size: 15px; color: var(--mute); margin-top: 4px; }
+.tooltip .tt-hint { font-size: 15px; color: var(--nes-cyan); margin-top: 2px; }
 
 /* ---------- Legend ---------- */
 .legend {
