@@ -6,6 +6,8 @@
   'use strict';
 
   var DATA = {};
+  var modalOpen = false;      // true while the pop-up window is showing
+  var suppressUntil = 0;      // timestamp; ignore tile taps until this time
   var mapEl = document.getElementById('map');
   var tooltip = document.getElementById('tooltip');
   var ttName = document.getElementById('tt-name');
@@ -63,8 +65,18 @@
       tile.addEventListener('focus', function () { showTooltipAtTile(code, tile); });
       tile.addEventListener('blur', hideTooltip);
 
-      // Click -> modal
-      tile.addEventListener('click', function () { openWindow(code); });
+      // Activate -> modal.
+      // Guard against (a) taps while the modal is open and (b) ghost taps that
+      // fire right after the modal closes. Both caused the wrong state to open
+      // on mobile when a tap leaked through to the tile behind the overlay.
+      tile.addEventListener('click', function (ev) {
+        if (modalOpen || Date.now() < suppressUntil) {
+          ev.preventDefault();
+          ev.stopPropagation();
+          return;
+        }
+        openWindow(code);
+      });
 
       frag.appendChild(tile);
     });
@@ -191,6 +203,8 @@
     winBody.innerHTML = html;
     winBody.scrollTop = 0;
     overlay.hidden = false;
+    modalOpen = true;
+    document.body.classList.add('modal-open');
     winClose.focus();
     document.addEventListener('keydown', onKeydown);
   }
@@ -202,9 +216,15 @@
 
   function closeWindow() {
     overlay.hidden = true;
+    modalOpen = false;
+    document.body.classList.remove('modal-open');
+    // Block any ghost tap that fires just after the overlay disappears from
+    // re-activating a tile that happened to be beneath the tap point.
+    suppressUntil = Date.now() + 450;
     document.removeEventListener('keydown', onKeydown);
     var sel = mapEl.querySelector('.tile.selected');
     if (sel) sel.classList.remove('selected');
+    hideTooltip();
     if (lastFocused && lastFocused.focus) lastFocused.focus();
   }
 
@@ -225,9 +245,23 @@
   }
 
   winClose.addEventListener('click', closeWindow);
+
+  // Close when the tap/click is on the dim backdrop itself (never when it is on
+  // the window or a link inside it). We handle both click (desktop) and touchend
+  // (mobile) so a tap on the backdrop reliably closes the window.
   overlay.addEventListener('click', function (ev) {
     if (ev.target === overlay) closeWindow();
   });
+  overlay.addEventListener('touchend', function (ev) {
+    if (ev.target === overlay) { ev.preventDefault(); closeWindow(); }
+  }, { passive: false });
+
+  // Links inside the modal open in a new tab (target="_blank"). We intentionally
+  // do NOT close the window here: the map already has pointer-events disabled
+  // while the modal is open, so nothing can leak through to a tile behind it.
+  // Keeping the modal open avoids the close->ghost-tap race that previously
+  // caused the wrong state's pop-up to appear on mobile. The user closes the
+  // window explicitly with the ✕ button or by tapping the dim backdrop.
 
   // Keep the copyright year current
   var yearEl = document.getElementById('year');
